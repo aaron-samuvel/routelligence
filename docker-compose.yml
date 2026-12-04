@@ -1,0 +1,21 @@
+# Optional Docker path (native Python works too, see README). Uses Ollama running on the host.
+#   docker compose up -d                       -> Routelligence on 127.0.0.1:8100
+#   POLICY_FILE=examples/policy.yaml docker compose up -d   -> with the example routing policy
+#   VERACACHE_URL=http://host.docker.internal:8000/v1 ...   -> strong-model answers cached by a VeraCache on the host
+services:
+  routelligence:
+    build: .
+    environment:
+      UPSTREAM_BASE_URL: ${UPSTREAM_BASE_URL:-http://host.docker.internal:11434/v1}
+      CHEAP_MODEL: ${CHEAP_MODEL:-qwen2.5:0.5b}
+      STRONG_MODEL: ${STRONG_MODEL:-llama3.2:3b}
+      POLICY_FILE: ${POLICY_FILE:-}
+      VERACACHE_URL: ${VERACACHE_URL:-}
+      API_KEYS: ${API_KEYS:-}
+      ADMIN_TOKEN: ${ADMIN_TOKEN:-}
+      HOST: 0.0.0.0
+    extra_hosts:
+      - "host.docker.internal:host-gateway"
+    ports:
+      - "127.0.0.1:${PORT:-8100}:8100"
+    restart: unless-stopped

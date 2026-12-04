@@ -1,0 +1,46 @@
+name: CI
+on:
+  push:
+    branches: [main]
+  pull_request:
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    strategy:
+      fail-fast: false
+      matrix:
+        python: ["3.12", "3.13"]
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: ${{ matrix.python }}
+          cache: pip
+          cache-dependency-path: requirements*.txt
+      - run: pip install -r requirements-dev.txt
+      - name: Lint (ruff)
+        run: ruff check routelligence scripts tests && ruff format --check routelligence scripts tests
+      - name: Tests (unit + router + proxy integration with a fake upstream)
+        run: pytest -q
+  docker:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - name: Build image
+        run: docker build -t routelligence:ci .
+      - name: Smoke test (probes, policy loads, upstream down -> 502, graceful stop)
+        run: |
+          docker run -d --name rl -p 8100:8100 -e HOST=0.0.0.0 -e POLICY_FILE=examples/policy.yaml \
+            -e UPSTREAM_BASE_URL=http://127.0.0.1:9/v1 routelligence:ci
+          for i in $(seq 1 30); do curl -fs http://127.0.0.1:8100/ready && break; sleep 1; done
+          curl -fs http://127.0.0.1:8100/live
+          curl -s http://127.0.0.1:8100/health | tee /tmp/h.json; echo
+          grep -q '"policy_rules":3' /tmp/h.json
+          code=$(curl -s -o /dev/null -w '%{http_code}' http://127.0.0.1:8100/v1/chat/completions \
+            -H 'content-type: application/json' -d '{"model":"auto","messages":[{"role":"user","content":"hi"}]}')
+          test "$code" = 502
+          docker stop -t 25 rl
+          docker logs rl 2>&1 | grep -q "Routelligence stopped"
+      - name: Invalid config refuses to start
+        run: |
+          if docker run --rm -e ERROR_BUDGET=5 routelligence:ci; then echo "should have failed"; exit 1; fi

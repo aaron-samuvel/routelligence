@@ -1,0 +1,132 @@
+{
+  "questions": 500,
+  "note": "extra cheap calls: consistency +3, verifier +1",
+  "scorers": {
+    "logprob": {
+      "auroc": 0.7558,
+      "eps_0.02": {
+        "accuracy": 0.703,
+        "escalation_rate": 0.893,
+        "regret": 0.0065
+      },
+      "eps_0.05": {
+        "accuracy": 0.6966,
+        "escalation_rate": 0.712,
+        "regret": 0.023
+      },
+      "eps_0.1": {
+        "accuracy": 0.6755,
+        "escalation_rate": 0.5306,
+        "regret": 0.0623
+      }
+    },
+    "mean(logprob, consistency)": {
+      "auroc": 0.7549,
+      "eps_0.02": {
+        "accuracy": 0.7024,
+        "escalation_rate": 0.9107,
+        "regret": 0.0062
+      },
+      "eps_0.05": {
+        "accuracy": 0.6974,
+        "escalation_rate": 0.7216,
+        "regret": 0.0221
+      },
+      "eps_0.1": {
+        "accuracy": 0.6738,
+        "escalation_rate": 0.5052,
+        "regret": 0.0626
+      }
+    },
+    "logprob x consistency": {
+      "auroc": 0.7505,
+      "eps_0.02": {
+        "accuracy": 0.703,
+        "escalation_rate": 0.893,
+        "regret": 0.0065
+      },
+      "eps_0.05": {
+        "accuracy": 0.6965,
+        "escalation_rate": 0.7117,
+        "regret": 0.0231
+      },
+      "eps_0.1": {
+        "accuracy": 0.6737,
+        "escalation_rate": 0.5003,
+        "regret": 0.0635
+      }
+    },
+    "min(logprob, consistency)": {
+      "auroc": 0.7496,
+      "eps_0.02": {
+        "accuracy": 0.703,
+        "escalation_rate": 0.893,
+        "regret": 0.0065
+      },
+      "eps_0.05": {
+        "accuracy": 0.6965,
+        "escalation_rate": 0.7117,
+        "regret": 0.0231
+      },
+      "eps_0.1": {
+        "accuracy": 0.6758,
+        "escalation_rate": 0.5046,
+        "regret": 0.0625
+      }
+    },
+    "mean(all three)": {
+      "auroc": 0.7459,
+      "eps_0.02": {
+        "accuracy": 0.6998,
+        "escalation_rate": 0.9417,
+        "regret": 0.0062
+      },
+      "eps_0.05": {
+        "accuracy": 0.6877,
+        "escalation_rate": 0.7954,
+        "regret": 0.0226
+      },
+      "eps_0.1": {
+        "accuracy": 0.6744,
+        "escalation_rate": 0.5068,
+        "regret": 0.0618
+      }
+    },
+    "logistic(logprob, consistency) 5-fold": {
+      "auroc": 0.7534,
+      "eps_0.02": {
+        "accuracy": 0.7036,
+        "escalation_rate": 0.8931,
+        "regret": 0.0065
+      },
+      "eps_0.05": {
+        "accuracy": 0.6967,
+        "escalation_rate": 0.7122,
+        "regret": 0.0234
+      },
+      "eps_0.1": {
+        "accuracy": 0.6752,
+        "escalation_rate": 0.5277,
+        "regret": 0.0625
+      }
+    },
+    "logistic(all three) 5-fold": {
+      "auroc": 0.754,
+      "eps_0.02": {
+        "accuracy": 0.7028,
+        "escalation_rate": 0.8959,
+        "regret": 0.0065
+      },
+      "eps_0.05": {
+        "accuracy": 0.6958,
+        "escalation_rate": 0.7122,
+        "regret": 0.0239
+      },
+      "eps_0.1": {
+        "accuracy": 0.6754,
+        "escalation_rate": 0.5275,
+        "regret": 0.0626
+      }
+    }
+  }
+}

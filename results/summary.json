@@ -1,0 +1,64 @@
+{
+  "questions": 500,
+  "by_split": {
+    "ARC-Easy": 250,
+    "ARC-Challenge": 250
+  },
+  "auroc": {
+    "qwen2.5:0.5b->llama3.2:3b:logprob": 0.7557651991614256,
+    "qwen2.5:0.5b->llama3.2:3b:consistency": 0.7113879061844863,
+    "qwen2.5:0.5b->llama3.2:3b:verifier": 0.6045761268343816,
+    "llama3.2:1b->llama3.2:3b:logprob": 0.6260227272727272
+  },
+  "single_models": {
+    "qwen2.5:0.5b": {
+      "accuracy": 0.576,
+      "escalation_rate": NaN,
+      "tokens": 100.556,
+      "ms": 260.8541335237096,
+      "usd_per_1k_req": 0.005027800000000001,
+      "compute": 50.278
+    },
+    "llama3.2:1b": {
+      "accuracy": 0.44,
+      "escalation_rate": NaN,
+      "tokens": 95.522,
+      "ms": 467.0346327923471,
+      "usd_per_1k_req": 0.0095522,
+      "compute": 118.44727999999999
+    },
+    "llama3.2:3b": {
+      "accuracy": 0.704,
+      "escalation_rate": NaN,
+      "tokens": 94.766,
+      "ms": 2700.8930481238344,
+      "usd_per_1k_req": 0.028429799999999998,
+      "compute": 304.19885999999997
+    }
+  },
+  "oracle": {
+    "accuracy": 0.806,
+    "escalation_rate": 0.42400000000000004,
+    "tokens": 141.27,
+    "ms": 1586.5346760577522,
+    "usd_per_1k_req": 0.017242,
+    "compute": 180.96994,
+    "regret": 0.0
+  },
+  "price_assumption_usd_per_mtok": {
+    "qwen2.5:0.5b": 0.05,
+    "llama3.2:1b": 0.1,
+    "llama3.2:3b": 0.3
+  },
+  "params_billion": {
+    "qwen2.5:0.5b": 0.5,
+    "llama3.2:1b": 1.24,
+    "llama3.2:3b": 3.21
+  },
+  "calibration_default": {
+    "0.01": 0.99,
+    "0.02": 0.96,
+    "0.05": 0.83,
+    "0.1": 0.64
+  }
+}

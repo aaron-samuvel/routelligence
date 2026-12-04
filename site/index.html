@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Routelligence — Confidence-Aware Cascade Routing for Local LLMs</title>
+<meta name="description" content="Routelligence: confidence-aware, error-budget-calibrated cascade routing for cost-efficient local LLM inference (FastAPI + Ollama).">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="hero">
+  <div class="wrap">
+    <p class="kicker">Open source · MIT · v0.1</p>
+    <h1>Routelligence</h1>
+    <p class="sub">Confidence-Aware Cascade Routing for Cost-Efficient Local LLM Inference</p>
+    <p class="lead">An OpenAI-compatible proxy that answers every request with a <strong>small model first</strong>.
+      It reads the model's own token probabilities and escalates to a larger model <strong>only when confidence is low</strong>.
+      The escalation threshold is calibrated so that accuracy lost compared with always using the large model stays under an error budget
+      you choose, with 95&nbsp;% confidence.</p>
+    <p class="cta"><a class="btn" href="https://github.com/aaron-samuvel/routelligence">View code on GitHub</a>
+      <a class="btn ghost" href="#results">Measured results</a> <a class="btn ghost" href="#demo">Interactive demo</a>
+      <a class="btn ghost" href="https://aaron-samuvel.github.io/veracache/">Companion: VeraCache</a></p>
+    <div id="headline" class="stats"></div>
+  </div>
+</header>
+<main class="wrap">
+<section>
+  <h2>The problem</h2>
+  <p>Small local models (0.5B parameters) are fast and cheap but often wrong. Larger ones (3B) are more accurate but several times slower on a
+    laptop CPU. Most requests are easy, so sending everything to the big model wastes time and money, and sending everything to the small one
+    loses accuracy. A <em>cascade</em> tries the small model first and escalates only uncertain cases (FrugalGPT, Chen et al. 2023).
+    Routelligence adds a <strong>statistical guarantee</strong>: the escalation threshold is chosen with a Clopper-Pearson upper bound,
+    so the accuracy lost compared with the big model stays under a budget ε.</p>
+</section>
+<section>
+  <h2>Architecture</h2>
+  <pre class="mermaid">
+flowchart LR
+  C[Client / OpenAI SDK] -->|model=auto| V[VeraCache<br/>semantic cache<br/>optional]
+  V -- hit --> C
+  V -- miss --> R[Routelligence proxy<br/>FastAPI]
+  C -. or directly .-> R
+  R --> S[Cheap model<br/>qwen2.5:0.5b<br/>with logprobs]
+  S --> K{"confidence ≥ τ(ε)?"}
+  K -- yes --> A[Return cheap answer]
+  K -- no --> L[Strong model<br/>llama3.2:3b] --> A
+  Cal[Calibrator<br/>Clopper-Pearson UCB<br/>fixed-sequence test] -. "τ per budget ε" .-> K
+  </pre>
+  <div class="grid3">
+    <div class="card"><h3>Score</h3><p>Three confidence scorers: <b>logprob</b> (probability of the chosen answer, free), <b>self-consistency</b>
+      (agreement of 3 sampled answers, 3 extra cheap calls) and <b>verifier</b> (the cheap model judges its own answer, 1 extra call).</p></div>
+    <div class="card"><h3>Calibrate</h3><p>On labelled data, define <i>regret</i> = kept the cheap answer, it was wrong, and the strong model was right.
+      Pick the lowest τ whose 95&nbsp;% upper bound on regret is ≤ ε.</p></div>
+    <div class="card"><h3>Integrate</h3><p>Routelligence is a standalone OpenAI-compatible proxy. To combine the projects, point VeraCache's
+      <code>UPSTREAM_BASE_URL</code> at it: cache hits skip the LLM entirely, and misses are routed.</p></div>
+  </div>
+</section>
+<section id="results">
+  <h2>Measured results</h2>
+  <p class="note">All numbers are loaded from <code>data/results.json</code>, which <code>scripts/build_site_data.py</code> builds from the
+    recorded outputs of real model runs (8-core CPU VM, no GPU, Ollama). Dollar figures use an <b>assumed</b> example price per model
+    (stated below). Latency and tokens are measured.</p>
+  <div id="datasets"></div>
+  <h3>Strategies (ARC-Easy + ARC-Challenge)</h3>
+  <div id="strategies"></div>
+  <h3>Calibrated cascade, 50 random 50/50 calibrate/test splits</h3>
+  <div id="cascade"></div>
+  <h3>Live proxy benchmark</h3>
+  <div id="bench"></div>
+  <div class="charts">
+    <figure><img src="assets/cost_vs_accuracy_usd.png" alt="accuracy vs cost"><figcaption>Accuracy vs estimated cost (assumed prices)</figcaption></figure>
+    <figure><img src="assets/cost_vs_accuracy_latency.png" alt="accuracy vs latency"><figcaption>Accuracy vs measured latency</figcaption></figure>
+    <figure><img src="assets/escalation_vs_budget.png" alt="escalation vs budget"><figcaption>Escalation rate vs error budget</figcaption></figure>
+    <figure><img src="assets/live_latency.png" alt="live latency"><figcaption>Live proxy latency per phase</figcaption></figure>
+  </div>
+</section>
+<section id="demo">
+  <h2>Interactive demo <span class="tag">computed in your browser from recorded real outputs</span></h2>
+  <p>Each of the <span id="nq"></span> ARC questions has a recorded qwen2.5:0.5b answer with its confidence and a recorded llama3.2:3b answer.
+    Move the threshold to see what the cascade would have done. No model runs in the page.</p>
+  <label>escalate when confidence &lt; τ = <b id="tval"></b> <input id="tslider" type="range" min="0" max="1" step="0.01" value="0.8"></label>
+  <div class="bars" id="tbars"></div>
+  <h3>Browse questions</h3>
+  <div class="controls"><button id="next">Random question</button> <select id="filt"><option value="all">all</option>
+    <option value="ARC-Easy">ARC-Easy</option><option value="ARC-Challenge">ARC-Challenge</option></select></div>
+  <div class="card" id="qcard" style="margin-top:10px"></div>
+</section>
+<section>
+  <h2>Run it yourself</h2>
+  <div class="grid2">
+    <div class="card"><h3>Windows 11 laptop (8&nbsp;GB)</h3>
+<pre><code>winget install Python.Python.3.12
+# Ollama: https://ollama.com/download/windows
+git clone https://github.com/aaron-samuvel/routelligence
+cd routelligence
+powershell -ExecutionPolicy Bypass -File scripts\setup.ps1
+powershell -ExecutionPolicy Bypass -File scripts\run.ps1
+# proxy on http://127.0.0.1:8100  (model = "auto")</code></pre></div>
+    <div class="card"><h3>Linux</h3>
+<pre><code>curl -fsSL https://ollama.com/install.sh | sh
+git clone https://github.com/aaron-samuvel/routelligence
+cd routelligence && bash scripts/setup.sh && bash scripts/run.sh
+# with VeraCache in front (in the veracache folder, .env):
+#   UPSTREAM_BASE_URL=http://127.0.0.1:8100/v1
+#   LLM_MODEL=auto</code></pre></div>
+  </div>
+</section>
+<section>
+  <h2>Limitations (honest)</h2>
+  <ul id="limits">
+    <li>Calibrated on ARC multiple-choice questions only. Thresholds need recalibrating for other tasks, especially free-form answers, where the
+      logprob scorer falls back to the mean token probability, which was not evaluated here.</li>
+    <li>The guarantee assumes live traffic resembles the calibration data, and the sample is 500 questions, so the bounds are wide.</li>
+    <li>Latency was measured sequentially on one CPU VM. Laptop numbers will differ. Dollar costs are illustrative assumptions.</li>
+    <li>Answers are graded by exact letter match. If the model replied with anything other than a letter, the answer counts as wrong.</li>
+  </ul>
+</section>
+</main>
+<footer class="wrap"><p>Routelligence · open source · MIT licence · <a href="https://github.com/aaron-samuvel/routelligence">source</a> · <a href="https://github.com/aaron-samuvel/routelligence/blob/main/CHANGELOG.md">changelog</a></p></footer>
+<script type="module">
+  import mermaid from "https://cdn.jsdelivr.net/npm/mermaid@11/dist/mermaid.esm.min.mjs";
+  mermaid.initialize({ startOnLoad: true, theme: "neutral" });
+</script>
+<script src="app.js"></script>
+</body>
+</html>

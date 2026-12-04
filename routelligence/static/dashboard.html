@@ -1,0 +1,74 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Routelligence dashboard</title>
+<style>
+body{font:14px/1.45 system-ui,sans-serif;margin:0;background:#f8fafc;color:#0f172a}
+header{background:#1e1b4b;color:#fff;padding:14px 22px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+header h1{font-size:18px;margin:0}header .s{opacity:.75;font-size:12px}
+main{padding:18px 22px;max-width:1200px;margin:auto}
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px}
+.card{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:12px 14px}
+.card b{display:block;font-size:22px}.card span{color:#64748b;font-size:12px}
+table{width:100%;border-collapse:collapse;background:#fff;border:1px solid #e2e8f0;border-radius:10px;overflow:hidden;margin-top:8px}
+th,td{padding:6px 8px;border-bottom:1px solid #eef2f7;text-align:left;font-size:13px;vertical-align:top}
+th{background:#f1f5f9}.cheap,.policy_cheap,.forced_cheap{color:#047857;font-weight:600}.escalated,.policy_strong,.forced_strong{color:#7c3aed;font-weight:600}
+.fallback_cheap,.fallback_strong,.budget_capped{color:#b45309;font-weight:600}.open{color:#b91c1c;font-weight:600}
+h2{font-size:15px;margin:22px 0 4px}.row{display:flex;gap:8px;flex-wrap:wrap;align-items:center}
+input,button,textarea{font:inherit;padding:5px 9px;border:1px solid #cbd5e1;border-radius:6px;background:#fff}
+button{cursor:pointer}#msg{color:#b91c1c}pre{background:#fff;border:1px solid #e2e8f0;border-radius:10px;padding:10px;overflow:auto}
+</style></head>
+<body>
+<header><h1>Routelligence</h1><span class="s" id="ver"></span><span class="s" id="upd"></span></header>
+<main>
+<div class="cards" id="cards"></div>
+<h2>Routes</h2><table id="routes"></table>
+<h2>Model circuits</h2><table id="circuits"></table>
+<h2>Admin</h2>
+<div class="row">
+  <input id="tok" type="password" placeholder="admin token (if ADMIN_TOKEN is set)" size="32">
+  <button id="refresh">Refresh</button> <button id="reload">Reload policy file</button>
+  <input id="tprompt" placeholder="test a prompt against the policy" size="40"> <button id="test">Which rule?</button>
+  <span id="msg"></span>
+</div>
+<h2>Recent requests</h2><table id="recent"></table>
+<h2>Active policy</h2><pre id="policy">–</pre>
+</main>
+<script>
+const $=id=>document.getElementById(id);
+$("tok").value=localStorage.getItem("rl_admin_token")||"";
+const H=()=>{const t=$("tok").value;localStorage.setItem("rl_admin_token",t);return t?{"X-Admin-Token":t}:{}};
+const pct=x=>(100*x).toFixed(1)+" %", ms=x=>x==null?"–":(x>=1000?(x/1000).toFixed(2)+" s":x.toFixed(1)+" ms");
+const esc=s=>String(s??"").replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const card=(v,l)=>`<div class="card"><b>${v}</b><span>${l}</span></div>`;
+async function load(){
+  try{
+    const m=await (await fetch("metrics")).json();
+    const h=await (await fetch("health")).json().catch(()=>({}));
+    $("ver").textContent=`v${h.version||"?"} · ${h.cheap_model} → ${h.strong_model} · scorer ${h.scorer} · ${h.calibrated?"calibrated":"default threshold"} · policy ${h.policy} · VeraCache ${h.veracache}`;
+    const lat=m.latency_ms||{};
+    $("cards").innerHTML=card(m.requests,"requests")+card(pct(m.escalation_rate),"escalation rate (decided requests)")+
+      card(ms(lat.cheap?.p50),"p50 latency, kept on cheap")+card(ms(lat.escalated?.p50),"p50 latency, escalated")+
+      card("$"+(m.est_cost_usd||0).toFixed(5),"est. spend (assumed prices)")+card(m.fallbacks,"model-down fallbacks")+
+      card(m.budget_capped,"budget-capped")+card(m.veracache_hits,"strong calls served by VeraCache")+
+      card(m.rate_limited,"rate-limited (429)")+card(m.auth_failures,"auth failures (401)");
+    const R=Object.entries(m.routes||{}).sort((a,b)=>b[1]-a[1]);
+    $("routes").innerHTML="<tr><th>route</th><th>requests</th></tr>"+R.map(([k,v])=>`<tr><td class="${k}">${esc(k)}</td><td>${v}</td></tr>`).join("");
+    const C=Object.entries(m.circuits||{});
+    $("circuits").innerHTML="<tr><th>model</th><th>state</th><th>consecutive failures</th><th>retry in</th><th>latency EWMA</th></tr>"+
+      (C.length?C.map(([k,v])=>`<tr><td>${esc(k)}</td><td class="${v.state}">${v.state}</td><td>${v.consecutive_failures}</td><td>${v.retry_in_s} s</td><td>${ms(v.latency_ewma_ms)}</td></tr>`).join(""):"<tr><td colspan=5>no calls yet</td></tr>");
+    const rr=await fetch("admin/recent?limit=30",{headers:H()});
+    if(rr.ok){const rec=(await rr.json()).recent;
+      $("recent").innerHTML="<tr><th>time</th><th>tenant</th><th>route</th><th>confidence</th><th>threshold</th><th>answered by</th><th>rule</th><th>latency</th><th>prompt</th></tr>"+
+      rec.map(r=>`<tr><td>${new Date(r.ts*1000).toLocaleTimeString()}</td><td>${esc(r.tenant)}</td><td class="${esc(r.route)}">${esc(r.route)}</td><td>${r.confidence??"–"}</td><td>${r.threshold??"–"}</td><td>${esc(r.answered_by)}${r.veracache?" ("+esc(r.veracache)+")":""}</td><td>${esc(r.policy_rule??"")}</td><td>${ms(r.latency_ms)}</td><td>${esc(r.prompt)}</td></tr>`).join("");
+      const p=await fetch("admin/policy",{headers:H()}); if(p.ok) $("policy").textContent=JSON.stringify(await p.json(),null,2);
+      $("msg").textContent="";
+    } else $("msg").textContent="admin data needs a valid admin token ("+rr.status+")";
+    $("upd").textContent="updated "+new Date().toLocaleTimeString();
+  }catch(e){$("msg").textContent=String(e)}
+}
+$("refresh").onclick=load;
+$("reload").onclick=async()=>{const r=await fetch("admin/policy/reload",{method:"POST",headers:H()});$("msg").textContent=JSON.stringify(await r.json());load()};
+$("test").onclick=async()=>{const r=await fetch("admin/policy/test",{method:"POST",headers:{...H(),"content-type":"application/json"},body:JSON.stringify({prompt:$("tprompt").value})});$("msg").textContent=JSON.stringify(await r.json())};
+load();setInterval(load,5000);
+</script>
+</body></html>

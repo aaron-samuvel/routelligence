@@ -1,0 +1,19 @@
+# Routelligence routing policy (POLICY_FILE=examples/policy.yaml). First matching rule wins.
+version: 1
+default:
+  action: cascade            # calibrated cheap -> strong cascade
+rules:
+  - name: code-and-math-go-strong
+    match:
+      any_keywords: ["stack trace", "traceback", "write a function", "sql query", "prove that"]
+    action: strong
+  - name: tiny-greetings-stay-cheap
+    match:
+      regex: "^(hi|hello|hey|thanks|thank you)\\b"
+      max_chars: 40
+    action: cheap
+  - name: premium-tenant-strict-budget
+    match:
+      headers: {x-tier: premium}
+    action: cascade
+    error_budget: 0.01

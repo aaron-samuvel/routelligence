@@ -1,0 +1,12 @@
+{
+  "ARC-Easy": {
+    "source": "huggingface:allenai/ai2_arc/ARC-Easy[test]",
+    "full_size": 2376,
+    "sampled": 250
+  },
+  "ARC-Challenge": {
+    "source": "huggingface:allenai/ai2_arc/ARC-Challenge[test]",
+    "full_size": 1172,
+    "sampled": 250
+  }
+}

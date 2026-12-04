@@ -1,0 +1,23 @@
+[project]
+name = "routelligence"
+version = "0.1.0"
+description = "Routelligence: confidence-aware cascade routing for cost-efficient local LLM inference"
+readme = "README.md"
+requires-python = ">=3.12"
+license = { text = "MIT" }
+authors = [{ name = "Routelligence contributors" }]
+
+[tool.setuptools]
+packages = ["routelligence"]
+
+[tool.ruff]
+line-length = 120
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "W", "I", "B", "UP"]
+ignore = ["E402", "B905"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+filterwarnings = ["ignore::DeprecationWarning"]

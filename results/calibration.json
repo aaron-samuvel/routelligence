@@ -1,0 +1,62 @@
+{
+  "cheap_model": "qwen2.5:0.5b",
+  "strong_model": "llama3.2:3b",
+  "scorer": "logprob",
+  "confidence": 0.95,
+  "target": "regret",
+  "budgets": {
+    "0.01": {
+      "threshold": 0.99,
+      "budget": 0.01,
+      "confidence": 0.95,
+      "method": "clopper_pearson",
+      "target": "regret",
+      "n": 500,
+      "n_loss": 1,
+      "empirical_loss": 0.002,
+      "upper_bound": 0.00945228220807518,
+      "escalation_rate": 0.942,
+      "feasible": true
+    },
+    "0.02": {
+      "threshold": 0.96,
+      "budget": 0.02,
+      "confidence": 0.95,
+      "method": "clopper_pearson",
+      "target": "regret",
+      "n": 500,
+      "n_loss": 4,
+      "empirical_loss": 0.008,
+      "upper_bound": 0.018212851796106527,
+      "escalation_rate": 0.85,
+      "feasible": true
+    },
+    "0.05": {
+      "threshold": 0.83,
+      "budget": 0.05,
+      "confidence": 0.95,
+      "method": "clopper_pearson",
+      "target": "regret",
+      "n": 500,
+      "n_loss": 15,
+      "empirical_loss": 0.03,
+      "upper_bound": 0.04581964275099681,
+      "escalation_rate": 0.672,
+      "feasible": true
+    },
+    "0.1": {
+      "threshold": 0.64,
+      "budget": 0.1,
+      "confidence": 0.95,
+      "method": "clopper_pearson",
+      "target": "regret",
+      "n": 500,
+      "n_loss": 36,
+      "empirical_loss": 0.072,
+      "upper_bound": 0.09397352641107869,
+      "escalation_rate": 0.48,
+      "feasible": true
+    }
+  },
+  "source": "ARC-Easy+Challenge, 500 questions"
+}
