@@ -166,7 +166,7 @@ python scripts/build_site_data.py
 
 ## Tests and CI
 
-`pytest -q`: **65 passed, 2 skipped** (the 2 are end-to-end tests that need a live proxy). It runs the unit tests and proxy integration tests with a fake upstream: routing, scorers, calibration, policy, fallbacks and breaker,
+`pytest -q`: **65 passed, 2 skipped** without a live proxy (as in CI), and **67 passed** with the proxy on :8100 and `VERACACHE_CHAIN_URL=http://127.0.0.1:8001` (the 2 end-to-end tests). It runs the unit tests and proxy integration tests with a fake upstream: routing, scorers, calibration, policy, fallbacks and breaker,
 budgets, VeraCache integration, auth, rate limits, streaming, Prometheus, probes, config validation and CLI. End-to-end tests run when a live proxy is up.
 GitHub Actions runs ruff and pytest on Python 3.12 and 3.13, builds the Docker image and smoke-tests it.
 
