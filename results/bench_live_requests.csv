@@ -1,0 +1,605 @@
+client_ms,text,answered_by,route,confidence,tokens_by_model,cache,usage_tokens,phase,qid,split,answer,correct
+16916.875621012878,D) motion of,qwen2.5:0.5b,direct,,{},,97,cheap_only,Mercury_7015540,ARC-Challenge,B,False
+276.50839000125416,B) kinetic,qwen2.5:0.5b,direct,,{},,108,cheap_only,Mercury_7139650,ARC-Challenge,C,False
+279.44500900048297,C) soil chemical,qwen2.5:0.5b,direct,,{},,113,cheap_only,Mercury_7159250,ARC-Challenge,C,True
+426.70951900072396,To determine which statement,qwen2.5:0.5b,direct,,{},,139,cheap_only,AIMS_2009_8_14,ARC-Challenge,A,False
+241.9825499964645,B) The shifting,qwen2.5:0.5b,direct,,{},,104,cheap_only,Mercury_7271513,ARC-Challenge,D,False
+139.279864000855,C) are expensive,qwen2.5:0.5b,direct,,{},,86,cheap_only,Mercury_7213325,ARC-Challenge,D,False
+160.77535398653708,A) temperature,qwen2.5:0.5b,direct,,{},,94,cheap_only,Mercury_416376,ARC-Challenge,D,False
+191.38630299130455,A) Plants began,qwen2.5:0.5b,direct,,{},,92,cheap_only,Mercury_SC_401656,ARC-Challenge,A,True
+183.91909600177314,D) Observe,qwen2.5:0.5b,direct,,{},,114,cheap_only,Mercury_SC_409245,ARC-Challenge,D,True
+186.85679700865876,B) Underground coal,qwen2.5:0.5b,direct,,{},,111,cheap_only,MDSA_2012_8_16,ARC-Challenge,B,True
+200.54532299400307,C),qwen2.5:0.5b,direct,,{},,131,cheap_only,ACTAAP_2009_7_8,ARC-Challenge,D,False
+183.42033300723415,C) the mass,qwen2.5:0.5b,direct,,{},,111,cheap_only,Mercury_7042945,ARC-Challenge,B,False
+166.9428879977204,D) A hot,qwen2.5:0.5b,direct,,{},,98,cheap_only,MDSA_2008_8_20,ARC-Challenge,C,False
+167.91927900339942,B) production of,qwen2.5:0.5b,direct,,{},,115,cheap_only,Mercury_7230388,ARC-Challenge,D,False
+229.59784600243438,A) fewer predators,qwen2.5:0.5b,direct,,{},,110,cheap_only,MCAS_2004_5_11,ARC-Challenge,D,False
+143.70265499746893,B) specialized cells,qwen2.5:0.5b,direct,,{},,80,cheap_only,Mercury_7206553,ARC-Challenge,D,False
+157.37027500290424,B),qwen2.5:0.5b,direct,,{},,96,cheap_only,Mercury_184363,ARC-Challenge,D,False
+221.73968100105412,C) Lyso,qwen2.5:0.5b,direct,,{},,145,cheap_only,MCAS_2006_9_28-v1,ARC-Challenge,C,True
+285.31814500456676,To determine the number,qwen2.5:0.5b,direct,,{},,93,cheap_only,Mercury_SC_415473,ARC-Challenge,C,False
+162.07310299796518,A) Stay on,qwen2.5:0.5b,direct,,{},,94,cheap_only,Mercury_SC_402029,ARC-Challenge,D,False
+213.40136100479867,B) muscular movement,qwen2.5:0.5b,direct,,{},,80,cheap_only,Mercury_7245840,ARC-Challenge,B,True
+139.9874619964976,C) It helps,qwen2.5:0.5b,direct,,{},,94,cheap_only,AKDE&ED_2008_4_19,ARC-Challenge,C,True
+150.6450830056565,A) 0,qwen2.5:0.5b,direct,,{},,98,cheap_only,MCAS_2006_9_34,ARC-Challenge,D,False
+147.52787099860143,C) They cause,qwen2.5:0.5b,direct,,{},,86,cheap_only,Mercury_SC_413628,ARC-Challenge,C,True
+129.59598799352534,A) frying an,qwen2.5:0.5b,direct,,{},,77,cheap_only,Mercury_SC_LBS10597,ARC-Challenge,A,True
+262.44949401007034,D) a mitochond,qwen2.5:0.5b,direct,,{},,124,cheap_only,Mercury_416505,ARC-Challenge,B,False
+228.31893399416003,A) tidal energy,qwen2.5:0.5b,direct,,{},,92,cheap_only,Mercury_SC_415453,ARC-Challenge,A,True
+158.85152800183278,D) Animals release,qwen2.5:0.5b,direct,,{},,104,cheap_only,Mercury_401428,ARC-Challenge,B,False
+237.69592300232034,B) pick up,qwen2.5:0.5b,direct,,{},,128,cheap_only,Mercury_7228358,ARC-Challenge,D,False
+264.51529799669515,C) They both,qwen2.5:0.5b,direct,,{},,152,cheap_only,Mercury_416645,ARC-Challenge,D,False
+261.3475429971004,D) Bottom dwell,qwen2.5:0.5b,direct,,{},,139,cheap_only,Mercury_7168823,ARC-Challenge,D,True
+138.7261589989066,C) compressional,qwen2.5:0.5b,direct,,{},,74,cheap_only,Mercury_7082023,ARC-Challenge,B,False
+254.3341109994799,A) Copper is,qwen2.5:0.5b,direct,,{},,94,cheap_only,Mercury_7082443,ARC-Challenge,B,False
+421.6064819920575,B) Repeat the,qwen2.5:0.5b,direct,,{},,130,cheap_only,Mercury_SC_402121,ARC-Challenge,B,True
+329.01209899864625,To determine how many,qwen2.5:0.5b,direct,,{},,130,cheap_only,Mercury_LBS10933,ARC-Challenge,A,False
+275.3028340084711,B),qwen2.5:0.5b,direct,,{},,107,cheap_only,Mercury_7249708,ARC-Challenge,B,True
+252.08152299455833,D) number of,qwen2.5:0.5b,direct,,{},,119,cheap_only,Mercury_7102323,ARC-Challenge,D,True
+258.61314999929164,C) cigarettes and,qwen2.5:0.5b,direct,,{},,101,cheap_only,Mercury_416671,ARC-Challenge,D,False
+260.8946809923509,To determine the average,qwen2.5:0.5b,direct,,{},,120,cheap_only,Mercury_415086,ARC-Challenge,D,False
+171.47009700420313,A) Rubber band,qwen2.5:0.5b,direct,,{},,76,cheap_only,VASoL_2009_3_2,ARC-Challenge,D,False
+257.38628998806234,B) are in,qwen2.5:0.5b,direct,,{},,105,cheap_only,Mercury_7032620,ARC-Challenge,B,True
+338.4081139956834,D) Earth's,qwen2.5:0.5b,direct,,{},,143,cheap_only,LEAP_2011_8_10434,ARC-Challenge,B,False
+248.1462889991235,A) the frequency,qwen2.5:0.5b,direct,,{},,106,cheap_only,Mercury_7174213,ARC-Challenge,D,False
+208.1467420066474,C) Communication,qwen2.5:0.5b,direct,,{},,78,cheap_only,Mercury_7283833,ARC-Challenge,B,False
+318.9929979998851,A) The water,qwen2.5:0.5b,direct,,{},,109,cheap_only,Mercury_SC_414339,ARC-Challenge,C,False
+361.6887990065152,C) by decreasing,qwen2.5:0.5b,direct,,{},,116,cheap_only,Mercury_7221078,ARC-Challenge,C,True
+260.1173680013744,B) observe and,qwen2.5:0.5b,direct,,{},,96,cheap_only,Mercury_SC_405937,ARC-Challenge,B,True
+304.03464900155086,B) biog,qwen2.5:0.5b,direct,,{},,105,cheap_only,MCAS_2003_8_21,ARC-Challenge,B,True
+281.21707000536844,C) Exother,qwen2.5:0.5b,direct,,{},,121,cheap_only,Mercury_7011130,ARC-Challenge,A,False
+201.96280399977695,A) by shielding,qwen2.5:0.5b,direct,,{},,87,cheap_only,Mercury_191625,ARC-Challenge,D,False
+274.85954300209414,C) What is,qwen2.5:0.5b,direct,,{},,115,cheap_only,Mercury_7223143,ARC-Challenge,D,False
+372.3654570057988,A) A whole,qwen2.5:0.5b,direct,,{},,124,cheap_only,NYSEDREGENTS_2012_8_28,ARC-Challenge,C,False
+269.9722770048538,B) The g,qwen2.5:0.5b,direct,,{},,112,cheap_only,MCAS_2014_5_13,ARC-Challenge,D,False
+296.1269669904141,B) determine the,qwen2.5:0.5b,direct,,{},,130,cheap_only,MDSA_2009_5_25,ARC-Challenge,B,True
+298.0656959989574,B) producing oxygen,qwen2.5:0.5b,direct,,{},,95,cheap_only,Mercury_SC_401277,ARC-Challenge,C,False
+333.34783899772447,A) green vegetables,qwen2.5:0.5b,direct,,{},,99,cheap_only,Mercury_SC_416181,ARC-Challenge,B,False
+275.3211660019588,D) reproductive system,qwen2.5:0.5b,direct,,{},,106,cheap_only,Mercury_7131758,ARC-Challenge,A,False
+206.48362800420728,C) nucleus,qwen2.5:0.5b,direct,,{},,73,cheap_only,Mercury_7016310,ARC-Challenge,C,True
+206.22976799495518,C),qwen2.5:0.5b,direct,,{},,89,cheap_only,Mercury_SC_400404,ARC-Challenge,D,False
+181.2728920049267,D) Water,qwen2.5:0.5b,direct,,{},,74,cheap_only,Mercury_SC_LBS10664,ARC-Challenge,C,False
+239.0059010067489,D) time,qwen2.5:0.5b,direct,,{},,113,cheap_only,Mercury_SC_409149,ARC-Easy,A,False
+212.280962994555,A) semiper,qwen2.5:0.5b,direct,,{},,97,cheap_only,Mercury_7194320,ARC-Easy,A,True
+262.56923298933543,C) the Moon,qwen2.5:0.5b,direct,,{},,91,cheap_only,Mercury_7084595,ARC-Easy,D,False
+268.207445013104,A) iron,qwen2.5:0.5b,direct,,{},,125,cheap_only,Mercury_7263655,ARC-Easy,A,True
+252.81432199699339,D) chemical weather,qwen2.5:0.5b,direct,,{},,104,cheap_only,Mercury_SC_400609,ARC-Easy,D,True
+173.59397299878765,B) aluminum,qwen2.5:0.5b,direct,,{},,73,cheap_only,Mercury_7223948,ARC-Easy,B,True
+193.96946400229353,B) convection,qwen2.5:0.5b,direct,,{},,79,cheap_only,NCEOGA_2013_5_6,ARC-Easy,B,True
+263.0768259987235,A) They v,qwen2.5:0.5b,direct,,{},,111,cheap_only,Mercury_7212048,ARC-Easy,A,True
+361.2167499959469,A) There may,qwen2.5:0.5b,direct,,{},,106,cheap_only,WASL_2005_5_10,ARC-Easy,A,True
+365.3795860009268,A) flooding,qwen2.5:0.5b,direct,,{},,112,cheap_only,MEAP_2005_8_15,ARC-Easy,A,True
+372.8746849956224,D) The animals,qwen2.5:0.5b,direct,,{},,132,cheap_only,Mercury_7116358,ARC-Easy,B,False
+320.6089409941342,A) tell the,qwen2.5:0.5b,direct,,{},,106,cheap_only,Mercury_SC_400214,ARC-Easy,A,True
+317.2672109940322,A) to dissip,qwen2.5:0.5b,direct,,{},,147,cheap_only,MCAS_2005_9_9,ARC-Easy,A,True
+419.41959600080736,C) The mass,qwen2.5:0.5b,direct,,{},,169,cheap_only,MDSA_2010_5_19,ARC-Easy,B,False
+283.2057539926609,D) a change,qwen2.5:0.5b,direct,,{},,115,cheap_only,Mercury_7041300,ARC-Easy,D,True
+234.46300499199424,C) rapid burial,qwen2.5:0.5b,direct,,{},,86,cheap_only,Mercury_7068425,ARC-Easy,B,False
+254.54015699506272,A) It uses,qwen2.5:0.5b,direct,,{},,111,cheap_only,Mercury_SC_410624,ARC-Easy,A,True
+236.98922600306105,A) chemical composition,qwen2.5:0.5b,direct,,{},,77,cheap_only,Mercury_184328,ARC-Easy,A,True
+180.67199300276116,C) phosphorus,qwen2.5:0.5b,direct,,{},,85,cheap_only,MCAS_2006_9_2,ARC-Easy,C,True
+212.17212500050664,D) Cell,qwen2.5:0.5b,direct,,{},,71,cheap_only,Mercury_7211015,ARC-Easy,D,True
+276.359085997683,B) flamm,qwen2.5:0.5b,direct,,{},,76,cheap_only,Mercury_7018060,ARC-Easy,B,True
+303.67048300104216,C) decrease in,qwen2.5:0.5b,direct,,{},,106,cheap_only,Mercury_7016363,ARC-Easy,C,True
+144.19891699799336,C) carbon dioxide,qwen2.5:0.5b,direct,,{},,76,cheap_only,ACTAAP_2014_7_12,ARC-Easy,C,True
+260.4361779958708,A) pressure at,qwen2.5:0.5b,direct,,{},,105,cheap_only,Mercury_7219118,ARC-Easy,C,False
+308.8895120017696,C) carbon dioxide,qwen2.5:0.5b,direct,,{},,118,cheap_only,Mercury_7207060,ARC-Easy,C,True
+270.06371700554155,A) It is,qwen2.5:0.5b,direct,,{},,89,cheap_only,ACTAAP_2007_7_30,ARC-Easy,A,True
+277.85117899475154,A) by using,qwen2.5:0.5b,direct,,{},,144,cheap_only,Mercury_401583,ARC-Easy,A,True
+259.1075410018675,B) weather patterns,qwen2.5:0.5b,direct,,{},,89,cheap_only,Mercury_SC_401275,ARC-Easy,C,False
+230.9613820107188,C) luster,qwen2.5:0.5b,direct,,{},,93,cheap_only,MCAS_2009_5_6512,ARC-Easy,C,True
+233.48722999799065,D) circulatory,qwen2.5:0.5b,direct,,{},,80,cheap_only,Mercury_SC_401811,ARC-Easy,D,True
+310.4529620031826,A) cool ocean,qwen2.5:0.5b,direct,,{},,122,cheap_only,Mercury_7165200,ARC-Easy,D,False
+239.94169000070542,B) dormant,qwen2.5:0.5b,direct,,{},,82,cheap_only,VASoL_2008_5_12,ARC-Easy,B,True
+247.03851800586563,A) a sunny,qwen2.5:0.5b,direct,,{},,100,cheap_only,Mercury_7268275,ARC-Easy,A,True
+280.01812600996345,D) sound,qwen2.5:0.5b,direct,,{},,74,cheap_only,NYSEDREGENTS_2010_4_3,ARC-Easy,D,True
+179.3109389982419,A) energy resources,qwen2.5:0.5b,direct,,{},,79,cheap_only,Mercury_7263428,ARC-Easy,C,False
+248.5351879877271,C) digestion,qwen2.5:0.5b,direct,,{},,85,cheap_only,TIMSS_2007_8_pg26,ARC-Easy,C,True
+238.44192099932116,"D) ""The",qwen2.5:0.5b,direct,,{},,98,cheap_only,ACTAAP_2007_7_2,ARC-Easy,C,False
+163.72427200258244,D) Venus,qwen2.5:0.5b,direct,,{},,74,cheap_only,MCAS_8_2014_21,ARC-Easy,D,True
+218.4402879938716,A) iron filings,qwen2.5:0.5b,direct,,{},,72,cheap_only,TIMSS_2003_4_pg81,ARC-Easy,D,False
+219.58657099457923,"A) Oxygen,",qwen2.5:0.5b,direct,,{},,98,cheap_only,ACTAAP_2010_7_10,ARC-Easy,C,False
+291.83374499552883,B) quas,qwen2.5:0.5b,direct,,{},,106,cheap_only,Mercury_7043680,ARC-Easy,B,True
+246.07384600676596,D) sunlight,qwen2.5:0.5b,direct,,{},,83,cheap_only,Mercury_SC_407706,ARC-Easy,B,False
+212.00948000478093,A) wetland,qwen2.5:0.5b,direct,,{},,85,cheap_only,Mercury_7064015,ARC-Easy,D,False
+242.14272199606057,C) Venus,qwen2.5:0.5b,direct,,{},,73,cheap_only,ACTAAP_2009_5_1,ARC-Easy,A,False
+297.8822110017063,B) The table,qwen2.5:0.5b,direct,,{},,134,cheap_only,Mercury_SC_400702,ARC-Easy,B,True
+320.1259189954726,A) intestines,qwen2.5:0.5b,direct,,{},,90,cheap_only,Mercury_7074988,ARC-Easy,A,True
+274.13894899655133,D) genetic engineering,qwen2.5:0.5b,direct,,{},,90,cheap_only,NYSEDREGENTS_2015_8_8,ARC-Easy,D,True
+208.35038399673067,A) 1,qwen2.5:0.5b,direct,,{},,85,cheap_only,Mercury_SC_402124,ARC-Easy,A,True
+152.19086500292178,C) genetic drift,qwen2.5:0.5b,direct,,{},,101,cheap_only,Mercury_7239365,ARC-Easy,C,True
+99.92526299902238,B) odor,qwen2.5:0.5b,direct,,{},,74,cheap_only,NYSEDREGENTS_2008_4_2,ARC-Easy,B,True
+117.92333199991845,A) carbon dioxide,qwen2.5:0.5b,direct,,{},,88,cheap_only,Mercury_7222863,ARC-Easy,D,False
+175.5715049948776,To determine which element,qwen2.5:0.5b,direct,,{},,94,cheap_only,Mercury_411731,ARC-Easy,B,False
+193.6637719918508,A) an organ,qwen2.5:0.5b,direct,,{},,108,cheap_only,Mercury_7136150,ARC-Easy,C,False
+137.36799800244626,B) trees can,qwen2.5:0.5b,direct,,{},,87,cheap_only,Mercury_SC_400406,ARC-Easy,B,True
+141.2689229910029,A),qwen2.5:0.5b,direct,,{},,90,cheap_only,Mercury_401337,ARC-Easy,C,False
+280.80313200189266,A) tested five,qwen2.5:0.5b,direct,,{},,138,cheap_only,LEAP_2006_8_10411,ARC-Easy,A,True
+211.61917499557603,A) infertility of,qwen2.5:0.5b,direct,,{},,88,cheap_only,Mercury_7109690,ARC-Easy,B,False
+245.35554299654905,B) be a,qwen2.5:0.5b,direct,,{},,140,cheap_only,MCAS_2004_8_2,ARC-Easy,C,False
+176.56871800136287,A) need to,qwen2.5:0.5b,direct,,{},,93,cheap_only,Mercury_SC_407164,ARC-Easy,D,False
+143.08446500217542,A) filtration,qwen2.5:0.5b,direct,,{},,79,cheap_only,Mercury_7215863,ARC-Easy,B,False
+12811.113489995478,C,llama3.2:3b,direct,,{},,91,strong_only,Mercury_7015540,ARC-Challenge,B,False
+811.3617549970513,C,llama3.2:3b,direct,,{},,102,strong_only,Mercury_7139650,ARC-Challenge,C,True
+754.5550680079032,C,llama3.2:3b,direct,,{},,107,strong_only,Mercury_7159250,ARC-Challenge,C,True
+1229.2300080007408,The correct answer is,llama3.2:3b,direct,,{},,134,strong_only,AIMS_2009_8_14,ARC-Challenge,A,False
+736.0851650009863,D,llama3.2:3b,direct,,{},,98,strong_only,Mercury_7271513,ARC-Challenge,D,True
+783.127117989352,The correct answer is,llama3.2:3b,direct,,{},,82,strong_only,Mercury_7213325,ARC-Challenge,D,False
+753.9769980066922,The correct answer is,llama3.2:3b,direct,,{},,90,strong_only,Mercury_416376,ARC-Challenge,D,False
+672.6681459986139,A],llama3.2:3b,direct,,{},,87,strong_only,Mercury_SC_401656,ARC-Challenge,A,True
+693.5531700000865,D,llama3.2:3b,direct,,{},,108,strong_only,Mercury_SC_409245,ARC-Challenge,D,True
+864.8047190072248,B),llama3.2:3b,direct,,{},,106,strong_only,MDSA_2012_8_16,ARC-Challenge,B,True
+953.127859000233,B.,llama3.2:3b,direct,,{},,127,strong_only,ACTAAP_2009_7_8,ARC-Challenge,D,False
+618.8300320063718,B,llama3.2:3b,direct,,{},,105,strong_only,Mercury_7042945,ARC-Challenge,B,True
+441.84788000711706,C,llama3.2:3b,direct,,{},,92,strong_only,MDSA_2008_8_20,ARC-Challenge,C,True
+496.48117600008845,C.,llama3.2:3b,direct,,{},,110,strong_only,Mercury_7230388,ARC-Challenge,D,False
+497.5130370003171,D,llama3.2:3b,direct,,{},,104,strong_only,MCAS_2004_5_11,ARC-Challenge,D,True
+306.63724899932276,B,llama3.2:3b,direct,,{},,74,strong_only,Mercury_7206553,ARC-Challenge,D,False
+533.8426039961632,The correct answer is,llama3.2:3b,direct,,{},,93,strong_only,Mercury_184363,ARC-Challenge,D,False
+552.3403410043102,C,llama3.2:3b,direct,,{},,139,strong_only,MCAS_2006_9_28-v1,ARC-Challenge,C,True
+299.4840189930983,C,llama3.2:3b,direct,,{},,86,strong_only,Mercury_SC_415473,ARC-Challenge,C,True
+338.0877929885173,B,llama3.2:3b,direct,,{},,88,strong_only,Mercury_SC_402029,ARC-Challenge,D,False
+299.36245299177244,B,llama3.2:3b,direct,,{},,74,strong_only,Mercury_7245840,ARC-Challenge,B,True
+415.86863799602725,C.,llama3.2:3b,direct,,{},,89,strong_only,AKDE&ED_2008_4_19,ARC-Challenge,C,True
+388.1766159902327,The correct answer is,llama3.2:3b,direct,,{},,90,strong_only,MCAS_2006_9_34,ARC-Challenge,D,False
+275.6968529865844,C,llama3.2:3b,direct,,{},,80,strong_only,Mercury_SC_413628,ARC-Challenge,C,True
+261.0846759926062,A,llama3.2:3b,direct,,{},,71,strong_only,Mercury_SC_LBS10597,ARC-Challenge,A,True
+727.6012780057499,B,llama3.2:3b,direct,,{},,118,strong_only,Mercury_416505,ARC-Challenge,B,True
+1132.0733369939262,The correct answer is,llama3.2:3b,direct,,{},,88,strong_only,Mercury_SC_415453,ARC-Challenge,A,False
+871.1776679992909,The correct answer is,llama3.2:3b,direct,,{},,100,strong_only,Mercury_401428,ARC-Challenge,B,False
+806.1463609919883,D,llama3.2:3b,direct,,{},,122,strong_only,Mercury_7228358,ARC-Challenge,D,True
+876.1813830060419,C,llama3.2:3b,direct,,{},,146,strong_only,Mercury_416645,ARC-Challenge,D,False
+921.2753869942389,C,llama3.2:3b,direct,,{},,133,strong_only,Mercury_7168823,ARC-Challenge,D,False
+511.13377600267995,B,llama3.2:3b,direct,,{},,68,strong_only,Mercury_7082023,ARC-Challenge,B,True
+470.46986999339424,A,llama3.2:3b,direct,,{},,88,strong_only,Mercury_7082443,ARC-Challenge,B,False
+995.736577999196,B.,llama3.2:3b,direct,,{},,125,strong_only,Mercury_SC_402121,ARC-Challenge,B,True
+1019.2490119952708,The correct answer is,llama3.2:3b,direct,,{},,122,strong_only,Mercury_LBS10933,ARC-Challenge,A,False
+641.2434749945533,B,llama3.2:3b,direct,,{},,102,strong_only,Mercury_7249708,ARC-Challenge,B,True
+688.0946830060566,D,llama3.2:3b,direct,,{},,112,strong_only,Mercury_7102323,ARC-Challenge,D,True
+919.5803949987749,D,llama3.2:3b,direct,,{},,95,strong_only,Mercury_416671,ARC-Challenge,D,True
+819.9258720123908,The correct answer is,llama3.2:3b,direct,,{},,107,strong_only,Mercury_415086,ARC-Challenge,D,False
+503.20223400194664,D,llama3.2:3b,direct,,{},,70,strong_only,VASoL_2009_3_2,ARC-Challenge,D,True
+785.0661300035426,B,llama3.2:3b,direct,,{},,99,strong_only,Mercury_7032620,ARC-Challenge,B,True
+846.5472790121567,D.,llama3.2:3b,direct,,{},,138,strong_only,LEAP_2011_8_10434,ARC-Challenge,B,False
+650.1164929941297,D,llama3.2:3b,direct,,{},,100,strong_only,Mercury_7174213,ARC-Challenge,D,True
+553.5653930128319,C,llama3.2:3b,direct,,{},,72,strong_only,Mercury_7283833,ARC-Challenge,B,False
+484.5850790006807,C,llama3.2:3b,direct,,{},,103,strong_only,Mercury_SC_414339,ARC-Challenge,C,True
+450.7228910078993,C.,llama3.2:3b,direct,,{},,111,strong_only,Mercury_7221078,ARC-Challenge,C,True
+366.2246620078804,B.,llama3.2:3b,direct,,{},,91,strong_only,Mercury_SC_405937,ARC-Challenge,B,True
+438.68225200276356,B,llama3.2:3b,direct,,{},,97,strong_only,MCAS_2003_8_21,ARC-Challenge,B,True
+445.5724829895189,D,llama3.2:3b,direct,,{},,115,strong_only,Mercury_7011130,ARC-Challenge,A,False
+384.81667199812364,B),llama3.2:3b,direct,,{},,82,strong_only,Mercury_191625,ARC-Challenge,D,False
+467.73007699812297,C,llama3.2:3b,direct,,{},,109,strong_only,Mercury_7223143,ARC-Challenge,D,False
+451.54966099653393,C,llama3.2:3b,direct,,{},,118,strong_only,NYSEDREGENTS_2012_8_28,ARC-Challenge,C,True
+484.2059689981397,B,llama3.2:3b,direct,,{},,106,strong_only,MCAS_2014_5_13,ARC-Challenge,D,False
+499.22172199876513,B,llama3.2:3b,direct,,{},,124,strong_only,MDSA_2009_5_25,ARC-Challenge,B,True
+507.432661994244,C.,llama3.2:3b,direct,,{},,90,strong_only,Mercury_SC_401277,ARC-Challenge,C,True
+530.9109319932759,B,llama3.2:3b,direct,,{},,93,strong_only,Mercury_SC_416181,ARC-Challenge,B,True
+723.2759939943207,B,llama3.2:3b,direct,,{},,100,strong_only,Mercury_7131758,ARC-Challenge,A,False
+509.70595600665547,C,llama3.2:3b,direct,,{},,67,strong_only,Mercury_7016310,ARC-Challenge,C,True
+670.9416869998677,C,llama3.2:3b,direct,,{},,84,strong_only,Mercury_SC_400404,ARC-Challenge,D,False
+529.0162330056773,C,llama3.2:3b,direct,,{},,68,strong_only,Mercury_SC_LBS10664,ARC-Challenge,C,True
+814.6453500085045,The correct answer is,llama3.2:3b,direct,,{},,105,strong_only,Mercury_SC_409149,ARC-Easy,A,False
+837.4833359994227,The correct answer is,llama3.2:3b,direct,,{},,93,strong_only,Mercury_7194320,ARC-Easy,A,False
+537.3357749922434,D,llama3.2:3b,direct,,{},,85,strong_only,Mercury_7084595,ARC-Easy,D,True
+1797.4438499950338,A),llama3.2:3b,direct,,{},,120,strong_only,Mercury_7263655,ARC-Easy,A,True
+1687.6664229930611,D,llama3.2:3b,direct,,{},,98,strong_only,Mercury_SC_400609,ARC-Easy,D,True
+1273.4073589963373,B,llama3.2:3b,direct,,{},,67,strong_only,Mercury_7223948,ARC-Easy,B,True
+525.8262930001365,B.,llama3.2:3b,direct,,{},,74,strong_only,NCEOGA_2013_5_6,ARC-Easy,B,True
+915.4968850052683,The correct answer is,llama3.2:3b,direct,,{},,107,strong_only,Mercury_7212048,ARC-Easy,A,False
+612.7010570053244,C,llama3.2:3b,direct,,{},,100,strong_only,WASL_2005_5_10,ARC-Easy,A,False
+637.568416990689,B,llama3.2:3b,direct,,{},,106,strong_only,MEAP_2005_8_15,ARC-Easy,A,False
+732.8358049999224,C,llama3.2:3b,direct,,{},,126,strong_only,Mercury_7116358,ARC-Easy,B,False
+590.589268002077,A,llama3.2:3b,direct,,{},,100,strong_only,Mercury_SC_400214,ARC-Easy,A,True
+753.2134979992406,A),llama3.2:3b,direct,,{},,142,strong_only,MCAS_2005_9_9,ARC-Easy,A,True
+789.6122929960256,The correct answer is,llama3.2:3b,direct,,{},,161,strong_only,MDSA_2010_5_19,ARC-Easy,B,False
+557.1602799900575,The correct answer is,llama3.2:3b,direct,,{},,111,strong_only,Mercury_7041300,ARC-Easy,D,False
+346.8869779899251,B,llama3.2:3b,direct,,{},,80,strong_only,Mercury_7068425,ARC-Easy,B,True
+417.0848679932533,A,llama3.2:3b,direct,,{},,105,strong_only,Mercury_SC_410624,ARC-Easy,A,True
+345.4188809992047,A),llama3.2:3b,direct,,{},,72,strong_only,Mercury_184328,ARC-Easy,A,True
+360.8378770004492,C.,llama3.2:3b,direct,,{},,80,strong_only,MCAS_2006_9_2,ARC-Easy,C,True
+282.17484201013576,D,llama3.2:3b,direct,,{},,65,strong_only,Mercury_7211015,ARC-Easy,D,True
+285.4971650085645,B,llama3.2:3b,direct,,{},,70,strong_only,Mercury_7018060,ARC-Easy,B,True
+473.1897720048437,C.,llama3.2:3b,direct,,{},,101,strong_only,Mercury_7016363,ARC-Easy,C,True
+360.44385099376086,C.,llama3.2:3b,direct,,{},,71,strong_only,ACTAAP_2014_7_12,ARC-Easy,C,True
+458.7067699903855,C.,llama3.2:3b,direct,,{},,100,strong_only,Mercury_7219118,ARC-Easy,C,True
+472.6930309989257,C,llama3.2:3b,direct,,{},,112,strong_only,Mercury_7207060,ARC-Easy,C,True
+362.91981300746556,A,llama3.2:3b,direct,,{},,83,strong_only,ACTAAP_2007_7_30,ARC-Easy,A,True
+779.7254739998607,C,llama3.2:3b,direct,,{},,138,strong_only,Mercury_401583,ARC-Easy,A,False
+613.8109140010783,C.,llama3.2:3b,direct,,{},,84,strong_only,Mercury_SC_401275,ARC-Easy,C,True
+614.5290239946917,C.,llama3.2:3b,direct,,{},,88,strong_only,MCAS_2009_5_6512,ARC-Easy,C,True
+477.6398399990285,D,llama3.2:3b,direct,,{},,74,strong_only,Mercury_SC_401811,ARC-Easy,D,True
+660.9930910053663,D,llama3.2:3b,direct,,{},,116,strong_only,Mercury_7165200,ARC-Easy,D,True
+529.6553399966797,B),llama3.2:3b,direct,,{},,77,strong_only,VASoL_2008_5_12,ARC-Easy,B,True
+647.8147309971973,C,llama3.2:3b,direct,,{},,94,strong_only,Mercury_7268275,ARC-Easy,A,False
+640.937699994538,D,llama3.2:3b,direct,,{},,68,strong_only,NYSEDREGENTS_2010_4_3,ARC-Easy,D,True
+513.4425239957636,C,llama3.2:3b,direct,,{},,73,strong_only,Mercury_7263428,ARC-Easy,C,True
+510.0672340049641,C.,llama3.2:3b,direct,,{},,80,strong_only,TIMSS_2007_8_pg26,ARC-Easy,C,True
+621.8424769904232,C,llama3.2:3b,direct,,{},,92,strong_only,ACTAAP_2007_7_2,ARC-Easy,C,True
+484.59604200616013,D,llama3.2:3b,direct,,{},,68,strong_only,MCAS_8_2014_21,ARC-Easy,D,True
+435.29251200379804,D,llama3.2:3b,direct,,{},,66,strong_only,TIMSS_2003_4_pg81,ARC-Easy,D,True
+752.6888690044871,C,llama3.2:3b,direct,,{},,92,strong_only,ACTAAP_2010_7_10,ARC-Easy,C,True
+670.7708739995724,B.,llama3.2:3b,direct,,{},,101,strong_only,Mercury_7043680,ARC-Easy,B,True
+590.0711829890497,B.,llama3.2:3b,direct,,{},,78,strong_only,Mercury_SC_407706,ARC-Easy,B,True
+463.8660769996932,C,llama3.2:3b,direct,,{},,79,strong_only,Mercury_7064015,ARC-Easy,D,False
+539.8833929939428,B),llama3.2:3b,direct,,{},,68,strong_only,ACTAAP_2009_5_1,ARC-Easy,A,False
+666.6182399931131,B,llama3.2:3b,direct,,{},,128,strong_only,Mercury_SC_400702,ARC-Easy,B,True
+589.5067730016308,A),llama3.2:3b,direct,,{},,85,strong_only,Mercury_7074988,ARC-Easy,A,True
+535.4937749943929,D,llama3.2:3b,direct,,{},,84,strong_only,NYSEDREGENTS_2015_8_8,ARC-Easy,D,True
+683.0174729984719,A) 1,llama3.2:3b,direct,,{},,81,strong_only,Mercury_SC_402124,ARC-Easy,A,True
+670.4627260041889,C,llama3.2:3b,direct,,{},,95,strong_only,Mercury_7239365,ARC-Easy,C,True
+402.0796949916985,B,llama3.2:3b,direct,,{},,68,strong_only,NYSEDREGENTS_2008_4_2,ARC-Easy,B,True
+373.42658700072207,D,llama3.2:3b,direct,,{},,82,strong_only,Mercury_7222863,ARC-Easy,D,True
+315.8566369966138,B,llama3.2:3b,direct,,{},,88,strong_only,Mercury_411731,ARC-Easy,B,True
+385.6671440007631,C,llama3.2:3b,direct,,{},,102,strong_only,Mercury_7136150,ARC-Easy,C,True
+291.7095909942873,B,llama3.2:3b,direct,,{},,81,strong_only,Mercury_SC_400406,ARC-Easy,B,True
+370.81088400736917,B.,llama3.2:3b,direct,,{},,86,strong_only,Mercury_401337,ARC-Easy,C,False
+648.0940990004456,"A
+The best",llama3.2:3b,direct,,{},,133,strong_only,LEAP_2006_8_10411,ARC-Easy,A,True
+383.86806899507064,B,llama3.2:3b,direct,,{},,82,strong_only,Mercury_7109690,ARC-Easy,B,True
+512.2884970041923,B,llama3.2:3b,direct,,{},,133,strong_only,MCAS_2004_8_2,ARC-Easy,C,False
+295.9341130044777,A,llama3.2:3b,direct,,{},,87,strong_only,Mercury_SC_407164,ARC-Easy,D,False
+336.28457599843387,B.,llama3.2:3b,direct,,{},,74,strong_only,Mercury_7215863,ARC-Easy,B,True
+903.9392059930833,C,llama3.2:3b,escalated,0.3702,"{""qwen2.5:0.5b"": 97, ""llama3.2:3b"": 91}",,91,cascade,Mercury_7015540,ARC-Challenge,B,False
+601.2917100015329,C,llama3.2:3b,escalated,0.7758,"{""qwen2.5:0.5b"": 108, ""llama3.2:3b"": 102}",,102,cascade,Mercury_7139650,ARC-Challenge,C,True
+476.578868998331,C,llama3.2:3b,escalated,0.4226,"{""qwen2.5:0.5b"": 113, ""llama3.2:3b"": 107}",,107,cascade,Mercury_7159250,ARC-Challenge,C,True
+624.8315620032372,The correct answer is,llama3.2:3b,escalated,0.5539,"{""qwen2.5:0.5b"": 139, ""llama3.2:3b"": 134}",,134,cascade,AIMS_2009_8_14,ARC-Challenge,A,False
+1144.241311994847,D,llama3.2:3b,escalated,0.6186,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 98}",,98,cascade,Mercury_7271513,ARC-Challenge,D,True
+1022.5339620083105,D,llama3.2:3b,escalated,0.6836,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",,80,cascade,Mercury_7213325,ARC-Challenge,D,True
+1208.7126730039017,The correct answer is,llama3.2:3b,escalated,0.8516,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 90}",,90,cascade,Mercury_416376,ARC-Challenge,D,False
+1098.1314230011776,A],llama3.2:3b,escalated,0.3946,"{""qwen2.5:0.5b"": 92, ""llama3.2:3b"": 87}",,87,cascade,Mercury_SC_401656,ARC-Challenge,A,True
+280.0654239981668,D) Observe,qwen2.5:0.5b,cheap,0.9939,"{""qwen2.5:0.5b"": 114}",,114,cascade,Mercury_SC_409245,ARC-Challenge,D,True
+79.5283890038263,B) Underground coal,qwen2.5:0.5b,cheap,0.9758,"{""qwen2.5:0.5b"": 111}",,111,cascade,MDSA_2012_8_16,ARC-Challenge,B,True
+636.1944490054157,The correct answer is,llama3.2:3b,escalated,0.6741,"{""qwen2.5:0.5b"": 131, ""llama3.2:3b"": 128}",,128,cascade,ACTAAP_2009_7_8,ARC-Challenge,D,False
+855.7524549978552,B,llama3.2:3b,escalated,0.5052,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 105}",,105,cascade,Mercury_7042945,ARC-Challenge,B,True
+742.1894239960238,C,llama3.2:3b,escalated,0.3828,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 92}",,92,cascade,MDSA_2008_8_20,ARC-Challenge,C,True
+759.4095779932104,C.,llama3.2:3b,escalated,0.3962,"{""qwen2.5:0.5b"": 115, ""llama3.2:3b"": 110}",,110,cascade,Mercury_7230388,ARC-Challenge,D,False
+656.2188389943913,D,llama3.2:3b,escalated,0.5213,"{""qwen2.5:0.5b"": 110, ""llama3.2:3b"": 104}",,104,cascade,MCAS_2004_5_11,ARC-Challenge,D,True
+443.939518998377,B) specialized cells,qwen2.5:0.5b,cheap,0.9645,"{""qwen2.5:0.5b"": 80}",,80,cascade,Mercury_7206553,ARC-Challenge,D,False
+1025.304877999588,D,llama3.2:3b,escalated,0.4598,"{""qwen2.5:0.5b"": 96, ""llama3.2:3b"": 91}",,91,cascade,Mercury_184363,ARC-Challenge,D,True
+693.441615003394,C,llama3.2:3b,escalated,0.9419,"{""qwen2.5:0.5b"": 145, ""llama3.2:3b"": 139}",,139,cascade,MCAS_2006_9_28-v1,ARC-Challenge,C,True
+1230.8603739948012,C,llama3.2:3b,escalated,0.6641,"{""qwen2.5:0.5b"": 93, ""llama3.2:3b"": 86}",,86,cascade,Mercury_SC_415473,ARC-Challenge,C,True
+1318.7444450013572,B),llama3.2:3b,escalated,0.833,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 89}",,89,cascade,Mercury_SC_402029,ARC-Challenge,D,False
+377.512815000955,B) muscular movement,qwen2.5:0.5b,cheap,0.9858,"{""qwen2.5:0.5b"": 80}",,80,cascade,Mercury_7245840,ARC-Challenge,B,True
+207.4727840081323,C) It helps,qwen2.5:0.5b,cheap,0.9994,"{""qwen2.5:0.5b"": 94}",,94,cascade,AKDE&ED_2008_4_19,ARC-Challenge,C,True
+960.0875970063498,The correct answer is,llama3.2:3b,escalated,0.6698,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 90}",,90,cascade,MCAS_2006_9_34,ARC-Challenge,D,False
+717.7476700016996,C,llama3.2:3b,escalated,0.4991,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",,80,cascade,Mercury_SC_413628,ARC-Challenge,C,True
+747.7448019926669,A,llama3.2:3b,escalated,0.4603,"{""qwen2.5:0.5b"": 77, ""llama3.2:3b"": 71}",,71,cascade,Mercury_SC_LBS10597,ARC-Challenge,A,True
+514.2706179904053,B,llama3.2:3b,escalated,0.6571,"{""qwen2.5:0.5b"": 124, ""llama3.2:3b"": 118}",,118,cascade,Mercury_416505,ARC-Challenge,B,True
+967.5484900071751,The correct answer is,llama3.2:3b,escalated,0.7454,"{""qwen2.5:0.5b"": 92, ""llama3.2:3b"": 88}",,88,cascade,Mercury_SC_415453,ARC-Challenge,A,False
+669.1546109941555,The correct answer is,llama3.2:3b,escalated,0.5398,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 100}",,100,cascade,Mercury_401428,ARC-Challenge,B,False
+496.8256050051423,D,llama3.2:3b,escalated,0.411,"{""qwen2.5:0.5b"": 128, ""llama3.2:3b"": 122}",,122,cascade,Mercury_7228358,ARC-Challenge,D,True
+501.7767660028767,C,llama3.2:3b,escalated,0.338,"{""qwen2.5:0.5b"": 152, ""llama3.2:3b"": 146}",,146,cascade,Mercury_416645,ARC-Challenge,D,False
+482.3384120099945,C,llama3.2:3b,escalated,0.42,"{""qwen2.5:0.5b"": 139, ""llama3.2:3b"": 133}",,133,cascade,Mercury_7168823,ARC-Challenge,D,False
+1013.0567029991653,B,llama3.2:3b,escalated,0.8715,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",,68,cascade,Mercury_7082023,ARC-Challenge,B,True
+1075.5862689984497,A,llama3.2:3b,escalated,0.3889,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 88}",,88,cascade,Mercury_7082443,ARC-Challenge,B,False
+777.3915810103063,B.,llama3.2:3b,escalated,0.5537,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 125}",,125,cascade,Mercury_SC_402121,ARC-Challenge,B,True
+738.467180999578,The correct answer is,llama3.2:3b,escalated,0.8951,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 122}",,122,cascade,Mercury_LBS10933,ARC-Challenge,A,False
+857.5436840037582,B,llama3.2:3b,escalated,0.5416,"{""qwen2.5:0.5b"": 107, ""llama3.2:3b"": 102}",,102,cascade,Mercury_7249708,ARC-Challenge,B,True
+657.2522600035882,D.,llama3.2:3b,escalated,0.8742,"{""qwen2.5:0.5b"": 119, ""llama3.2:3b"": 113}",,113,cascade,Mercury_7102323,ARC-Challenge,D,True
+755.5353269999614,D,llama3.2:3b,escalated,0.5372,"{""qwen2.5:0.5b"": 101, ""llama3.2:3b"": 95}",,95,cascade,Mercury_416671,ARC-Challenge,D,True
+801.2113139993744,The correct answer is,llama3.2:3b,escalated,0.7768,"{""qwen2.5:0.5b"": 120, ""llama3.2:3b"": 107}",,107,cascade,Mercury_415086,ARC-Challenge,D,False
+954.8926510033198,D,llama3.2:3b,escalated,0.3873,"{""qwen2.5:0.5b"": 76, ""llama3.2:3b"": 70}",,70,cascade,VASoL_2009_3_2,ARC-Challenge,D,True
+722.4177750031231,B,llama3.2:3b,escalated,0.3825,"{""qwen2.5:0.5b"": 105, ""llama3.2:3b"": 99}",,99,cascade,Mercury_7032620,ARC-Challenge,B,True
+733.3484609989682,D.,llama3.2:3b,escalated,0.4115,"{""qwen2.5:0.5b"": 143, ""llama3.2:3b"": 138}",,138,cascade,LEAP_2011_8_10434,ARC-Challenge,B,False
+818.1668129982427,D,llama3.2:3b,escalated,0.7613,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",,100,cascade,Mercury_7174213,ARC-Challenge,D,True
+1041.6330470034154,B.,llama3.2:3b,escalated,0.4732,"{""qwen2.5:0.5b"": 78, ""llama3.2:3b"": 73}",,73,cascade,Mercury_7283833,ARC-Challenge,B,True
+788.010143005522,C,llama3.2:3b,escalated,0.8559,"{""qwen2.5:0.5b"": 109, ""llama3.2:3b"": 103}",,103,cascade,Mercury_SC_414339,ARC-Challenge,C,True
+712.0084060006775,C.,llama3.2:3b,escalated,0.8152,"{""qwen2.5:0.5b"": 116, ""llama3.2:3b"": 111}",,111,cascade,Mercury_7221078,ARC-Challenge,C,True
+386.20218900905456,B) observe and,qwen2.5:0.5b,cheap,0.9812,"{""qwen2.5:0.5b"": 96}",,96,cascade,Mercury_SC_405937,ARC-Challenge,B,True
+234.2687409982318,B) biog,qwen2.5:0.5b,cheap,0.967,"{""qwen2.5:0.5b"": 105}",,105,cascade,MCAS_2003_8_21,ARC-Challenge,B,True
+557.3662020033225,D,llama3.2:3b,escalated,0.5431,"{""qwen2.5:0.5b"": 121, ""llama3.2:3b"": 115}",,115,cascade,Mercury_7011130,ARC-Challenge,A,False
+808.7651910027489,B),llama3.2:3b,escalated,0.8906,"{""qwen2.5:0.5b"": 87, ""llama3.2:3b"": 82}",,82,cascade,Mercury_191625,ARC-Challenge,D,False
+679.3460699991556,C,llama3.2:3b,escalated,0.4942,"{""qwen2.5:0.5b"": 115, ""llama3.2:3b"": 109}",,109,cascade,Mercury_7223143,ARC-Challenge,D,False
+533.3206430077553,C,llama3.2:3b,escalated,0.3893,"{""qwen2.5:0.5b"": 124, ""llama3.2:3b"": 118}",,118,cascade,NYSEDREGENTS_2012_8_28,ARC-Challenge,C,True
+488.48766399896704,B,llama3.2:3b,escalated,0.6605,"{""qwen2.5:0.5b"": 112, ""llama3.2:3b"": 106}",,106,cascade,MCAS_2014_5_13,ARC-Challenge,D,False
+479.33634799846914,B,llama3.2:3b,escalated,0.5897,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 124}",,124,cascade,MDSA_2009_5_25,ARC-Challenge,B,True
+677.8797930019209,C.,llama3.2:3b,escalated,0.5997,"{""qwen2.5:0.5b"": 95, ""llama3.2:3b"": 90}",,90,cascade,Mercury_SC_401277,ARC-Challenge,C,True
+577.2018389980076,B,llama3.2:3b,escalated,0.9244,"{""qwen2.5:0.5b"": 99, ""llama3.2:3b"": 93}",,93,cascade,Mercury_SC_416181,ARC-Challenge,B,True
+546.9773150107358,B,llama3.2:3b,escalated,0.3911,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",,100,cascade,Mercury_7131758,ARC-Challenge,A,False
+795.8586099994136,C,llama3.2:3b,escalated,0.8999,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 67}",,67,cascade,Mercury_7016310,ARC-Challenge,C,True
+728.1057000072906,C,llama3.2:3b,escalated,0.3137,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 84}",,84,cascade,Mercury_SC_400404,ARC-Challenge,D,False
+1110.322216001805,C,llama3.2:3b,escalated,0.5108,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",,68,cascade,Mercury_SC_LBS10664,ARC-Challenge,C,True
+293.26055900310166,D) time,qwen2.5:0.5b,cheap,0.9796,"{""qwen2.5:0.5b"": 113}",,113,cascade,Mercury_SC_409149,ARC-Easy,A,False
+69.2455670068739,A) semiper,qwen2.5:0.5b,cheap,0.9992,"{""qwen2.5:0.5b"": 97}",,97,cascade,Mercury_7194320,ARC-Easy,A,True
+952.7076020021923,D,llama3.2:3b,escalated,0.5733,"{""qwen2.5:0.5b"": 91, ""llama3.2:3b"": 85}",,85,cascade,Mercury_7084595,ARC-Easy,D,True
+1112.1401749987854,A),llama3.2:3b,escalated,0.8034,"{""qwen2.5:0.5b"": 125, ""llama3.2:3b"": 120}",,120,cascade,Mercury_7263655,ARC-Easy,A,True
+779.3633399996907,D,llama3.2:3b,escalated,0.8508,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 98}",,98,cascade,Mercury_SC_400609,ARC-Easy,D,True
+1728.3887949888594,B,llama3.2:3b,escalated,0.5113,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 67}",,67,cascade,Mercury_7223948,ARC-Easy,B,True
+352.81845201097894,B) convection,qwen2.5:0.5b,cheap,0.9674,"{""qwen2.5:0.5b"": 79}",,79,cascade,NCEOGA_2013_5_6,ARC-Easy,B,True
+595.940906991018,The correct answer is,llama3.2:3b,escalated,0.5836,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 107}",,107,cascade,Mercury_7212048,ARC-Easy,A,False
+645.0864290090976,C,llama3.2:3b,escalated,0.6634,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",,100,cascade,WASL_2005_5_10,ARC-Easy,A,False
+622.0095440075966,B,llama3.2:3b,escalated,0.5006,"{""qwen2.5:0.5b"": 112, ""llama3.2:3b"": 106}",,106,cascade,MEAP_2005_8_15,ARC-Easy,A,False
+615.5264830013039,B,llama3.2:3b,escalated,0.3137,"{""qwen2.5:0.5b"": 132, ""llama3.2:3b"": 126}",,126,cascade,Mercury_7116358,ARC-Easy,B,True
+927.1213659958448,A,llama3.2:3b,escalated,0.6,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",,100,cascade,Mercury_SC_400214,ARC-Easy,A,True
+742.9054279928096,A),llama3.2:3b,escalated,0.8982,"{""qwen2.5:0.5b"": 147, ""llama3.2:3b"": 142}",,142,cascade,MCAS_2005_9_9,ARC-Easy,A,True
+892.9477329947986,The correct answer is,llama3.2:3b,escalated,0.3582,"{""qwen2.5:0.5b"": 169, ""llama3.2:3b"": 161}",,161,cascade,MDSA_2010_5_19,ARC-Easy,B,False
+297.46877698926255,D) a change,qwen2.5:0.5b,cheap,0.9728,"{""qwen2.5:0.5b"": 115}",,115,cascade,Mercury_7041300,ARC-Easy,D,True
+971.0799880122067,B,llama3.2:3b,escalated,0.3423,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",,80,cascade,Mercury_7068425,ARC-Easy,B,True
+647.9332849994535,A,llama3.2:3b,escalated,0.6026,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 105}",,105,cascade,Mercury_SC_410624,ARC-Easy,A,True
+1163.9889869984472,A),llama3.2:3b,escalated,0.4563,"{""qwen2.5:0.5b"": 77, ""llama3.2:3b"": 72}",,72,cascade,Mercury_184328,ARC-Easy,A,True
+458.32974898803513,C) phosphorus,qwen2.5:0.5b,cheap,0.9801,"{""qwen2.5:0.5b"": 85}",,85,cascade,MCAS_2006_9_2,ARC-Easy,C,True
+139.5966279960703,D) cell,qwen2.5:0.5b,cheap,0.9942,"{""qwen2.5:0.5b"": 71}",,71,cascade,Mercury_7211015,ARC-Easy,D,True
+254.89334300800692,B) flamm,qwen2.5:0.5b,cheap,0.963,"{""qwen2.5:0.5b"": 76}",,76,cascade,Mercury_7018060,ARC-Easy,B,True
+798.5101770027541,C.,llama3.2:3b,escalated,0.8184,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 101}",,101,cascade,Mercury_7016363,ARC-Easy,C,True
+410.2983460034011,C) carbon dioxide,qwen2.5:0.5b,cheap,0.9853,"{""qwen2.5:0.5b"": 76}",,76,cascade,ACTAAP_2014_7_12,ARC-Easy,C,True
+791.7614340112777,C.,llama3.2:3b,escalated,0.4466,"{""qwen2.5:0.5b"": 105, ""llama3.2:3b"": 100}",,100,cascade,Mercury_7219118,ARC-Easy,C,True
+253.67259699851274,C) carbon dioxide,qwen2.5:0.5b,cheap,0.9911,"{""qwen2.5:0.5b"": 118}",,118,cascade,Mercury_7207060,ARC-Easy,C,True
+956.2006810010644,A,llama3.2:3b,escalated,0.5002,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 83}",,83,cascade,ACTAAP_2007_7_30,ARC-Easy,A,True
+488.59158500272315,C,llama3.2:3b,escalated,0.3924,"{""qwen2.5:0.5b"": 144, ""llama3.2:3b"": 138}",,138,cascade,Mercury_401583,ARC-Easy,A,False
+576.6414060053648,C.,llama3.2:3b,escalated,0.5211,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 84}",,84,cascade,Mercury_SC_401275,ARC-Easy,C,True
+862.5312490039505,C.,llama3.2:3b,escalated,0.9513,"{""qwen2.5:0.5b"": 93, ""llama3.2:3b"": 88}",,88,cascade,MCAS_2009_5_6512,ARC-Easy,C,True
+292.29394999856595,D) circulatory,qwen2.5:0.5b,cheap,0.9909,"{""qwen2.5:0.5b"": 80}",,80,cascade,Mercury_SC_401811,ARC-Easy,D,True
+349.4340140023269,D,llama3.2:3b,escalated,0.5238,"{""qwen2.5:0.5b"": 122, ""llama3.2:3b"": 116}",,116,cascade,Mercury_7165200,ARC-Easy,D,True
+233.9819300104864,B) dormant,qwen2.5:0.5b,cheap,0.9956,"{""qwen2.5:0.5b"": 82}",,82,cascade,VASoL_2008_5_12,ARC-Easy,B,True
+435.56898800306953,C,llama3.2:3b,escalated,0.4914,"{""qwen2.5:0.5b"": 100, ""llama3.2:3b"": 94}",,94,cascade,Mercury_7268275,ARC-Easy,A,False
+295.49936499097385,D) sound,qwen2.5:0.5b,cheap,0.9709,"{""qwen2.5:0.5b"": 74}",,74,cascade,NYSEDREGENTS_2010_4_3,ARC-Easy,D,True
+599.8971700028051,C,llama3.2:3b,escalated,0.4891,"{""qwen2.5:0.5b"": 79, ""llama3.2:3b"": 73}",,73,cascade,Mercury_7263428,ARC-Easy,C,True
+287.8062709933147,C) digestion,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 85}",,85,cascade,TIMSS_2007_8_pg26,ARC-Easy,C,True
+760.0512680073734,C,llama3.2:3b,escalated,0.3348,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 92}",,92,cascade,ACTAAP_2007_7_2,ARC-Easy,C,True
+1059.5141209923895,D,llama3.2:3b,escalated,0.4527,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",,68,cascade,MCAS_8_2014_21,ARC-Easy,D,True
+1130.5707119900035,D,llama3.2:3b,escalated,0.5642,"{""qwen2.5:0.5b"": 72, ""llama3.2:3b"": 66}",,66,cascade,TIMSS_2003_4_pg81,ARC-Easy,D,True
+632.8162660065573,C,llama3.2:3b,escalated,0.6507,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 92}",,92,cascade,ACTAAP_2010_7_10,ARC-Easy,C,True
+313.9368279953487,B) quas,qwen2.5:0.5b,cheap,0.9743,"{""qwen2.5:0.5b"": 106}",,106,cascade,Mercury_7043680,ARC-Easy,B,True
+1031.7342689959332,B.,llama3.2:3b,escalated,0.4845,"{""qwen2.5:0.5b"": 83, ""llama3.2:3b"": 78}",,78,cascade,Mercury_SC_407706,ARC-Easy,B,True
+1000.3484890039545,C,llama3.2:3b,escalated,0.5298,"{""qwen2.5:0.5b"": 85, ""llama3.2:3b"": 79}",,79,cascade,Mercury_7064015,ARC-Easy,D,False
+1239.3242120015202,B) Earth,llama3.2:3b,escalated,0.7301,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 69}",,69,cascade,ACTAAP_2009_5_1,ARC-Easy,A,False
+744.2273859924171,B,llama3.2:3b,escalated,0.5244,"{""qwen2.5:0.5b"": 134, ""llama3.2:3b"": 128}",,128,cascade,Mercury_SC_400702,ARC-Easy,B,True
+280.40235000662506,A) intestines,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 90}",,90,cascade,Mercury_7074988,ARC-Easy,A,True
+236.98620600043796,D) genetic engineering,qwen2.5:0.5b,cheap,0.9974,"{""qwen2.5:0.5b"": 90}",,90,cascade,NYSEDREGENTS_2015_8_8,ARC-Easy,D,True
+843.2355850090971,A) 1,llama3.2:3b,escalated,0.6324,"{""qwen2.5:0.5b"": 85, ""llama3.2:3b"": 81}",,81,cascade,Mercury_SC_402124,ARC-Easy,A,True
+428.7418960011564,C) genetic drift,qwen2.5:0.5b,cheap,0.9853,"{""qwen2.5:0.5b"": 101}",,101,cascade,Mercury_7239365,ARC-Easy,C,True
+162.19437499239575,B) odor,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 74}",,74,cascade,NYSEDREGENTS_2008_4_2,ARC-Easy,B,True
+965.501625003526,D,llama3.2:3b,escalated,0.5928,"{""qwen2.5:0.5b"": 88, ""llama3.2:3b"": 82}",,82,cascade,Mercury_7222863,ARC-Easy,D,True
+748.0355009902269,B,llama3.2:3b,escalated,0.6852,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 88}",,88,cascade,Mercury_411731,ARC-Easy,B,True
+668.9441280032042,C,llama3.2:3b,escalated,0.88,"{""qwen2.5:0.5b"": 108, ""llama3.2:3b"": 102}",,102,cascade,Mercury_7136150,ARC-Easy,C,True
+273.6322449927684,B) trees can,qwen2.5:0.5b,cheap,0.9618,"{""qwen2.5:0.5b"": 87}",,87,cascade,Mercury_SC_400406,ARC-Easy,B,True
+903.8490909879329,B,llama3.2:3b,escalated,0.4191,"{""qwen2.5:0.5b"": 91, ""llama3.2:3b"": 85}",,85,cascade,Mercury_401337,ARC-Easy,C,False
+858.9216620021034,"A
+The best",llama3.2:3b,escalated,0.7271,"{""qwen2.5:0.5b"": 138, ""llama3.2:3b"": 133}",,133,cascade,LEAP_2006_8_10411,ARC-Easy,A,True
+1141.5300799999386,B,llama3.2:3b,escalated,0.9598,"{""qwen2.5:0.5b"": 88, ""llama3.2:3b"": 82}",,82,cascade,Mercury_7109690,ARC-Easy,B,True
+830.9580540080788,B,llama3.2:3b,escalated,0.6223,"{""qwen2.5:0.5b"": 140, ""llama3.2:3b"": 133}",,133,cascade,MCAS_2004_8_2,ARC-Easy,C,False
+1112.871240999084,A,llama3.2:3b,escalated,0.6395,"{""qwen2.5:0.5b"": 93, ""llama3.2:3b"": 87}",,87,cascade,Mercury_SC_407164,ARC-Easy,D,False
+1052.154877994326,B.,llama3.2:3b,escalated,0.9443,"{""qwen2.5:0.5b"": 79, ""llama3.2:3b"": 74}",,74,cascade,Mercury_7215863,ARC-Easy,B,True
+1030.5532610072987,C,llama3.2:3b,escalated,0.3888,"{""qwen2.5:0.5b"": 97, ""llama3.2:3b"": 91}",MISS,91,chain_pass1,Mercury_7015540,ARC-Challenge,B,False
+607.177372003207,C,llama3.2:3b,escalated,0.8941,"{""qwen2.5:0.5b"": 108, ""llama3.2:3b"": 102}",MISS,102,chain_pass1,Mercury_7139650,ARC-Challenge,C,True
+557.8538849949837,C,llama3.2:3b,escalated,0.4226,"{""qwen2.5:0.5b"": 113, ""llama3.2:3b"": 107}",MISS,107,chain_pass1,Mercury_7159250,ARC-Challenge,C,True
+742.7565420075553,The correct answer is,llama3.2:3b,escalated,0.5539,"{""qwen2.5:0.5b"": 139, ""llama3.2:3b"": 134}",MISS,134,chain_pass1,AIMS_2009_8_14,ARC-Challenge,A,False
+690.9866210044129,D,llama3.2:3b,escalated,0.5841,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 98}",MISS,98,chain_pass1,Mercury_7271513,ARC-Challenge,D,True
+808.2302969996817,D,llama3.2:3b,escalated,0.649,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",MISS,80,chain_pass1,Mercury_7213325,ARC-Challenge,D,True
+1259.7556179971434,B.,llama3.2:3b,escalated,0.8344,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 89}",MISS,89,chain_pass1,Mercury_416376,ARC-Challenge,D,False
+1387.7822500071488,A],llama3.2:3b,escalated,0.4049,"{""qwen2.5:0.5b"": 92, ""llama3.2:3b"": 87}",MISS,87,chain_pass1,Mercury_SC_401656,ARC-Challenge,A,True
+282.9649810009869,D) Observe,qwen2.5:0.5b,cheap,0.9939,"{""qwen2.5:0.5b"": 114}",MISS,114,chain_pass1,Mercury_SC_409245,ARC-Challenge,D,True
+207.7259609941393,B) Underground coal,qwen2.5:0.5b,cheap,0.9758,"{""qwen2.5:0.5b"": 111}",MISS,111,chain_pass1,MDSA_2012_8_16,ARC-Challenge,B,True
+1042.0230470044771,The correct answer is,llama3.2:3b,escalated,0.6741,"{""qwen2.5:0.5b"": 131, ""llama3.2:3b"": 128}",MISS,128,chain_pass1,ACTAAP_2009_7_8,ARC-Challenge,D,False
+747.8368989977753,B,llama3.2:3b,escalated,0.4921,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 105}",MISS,105,chain_pass1,Mercury_7042945,ARC-Challenge,B,True
+924.0336959919659,C,llama3.2:3b,escalated,0.3828,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 92}",MISS,92,chain_pass1,MDSA_2008_8_20,ARC-Challenge,C,True
+938.3562339935452,C.,llama3.2:3b,escalated,0.3962,"{""qwen2.5:0.5b"": 115, ""llama3.2:3b"": 110}",MISS,110,chain_pass1,Mercury_7230388,ARC-Challenge,D,False
+739.2881539999507,D,llama3.2:3b,escalated,0.5213,"{""qwen2.5:0.5b"": 110, ""llama3.2:3b"": 104}",MISS,104,chain_pass1,MCAS_2004_5_11,ARC-Challenge,D,True
+512.4230610090308,B) specialized cells,qwen2.5:0.5b,cheap,0.9775,"{""qwen2.5:0.5b"": 80}",MISS,80,chain_pass1,Mercury_7206553,ARC-Challenge,D,False
+1469.4478919991525,D,llama3.2:3b,escalated,0.4822,"{""qwen2.5:0.5b"": 96, ""llama3.2:3b"": 91}",MISS,91,chain_pass1,Mercury_184363,ARC-Challenge,D,True
+808.1828769936692,C,llama3.2:3b,escalated,0.9419,"{""qwen2.5:0.5b"": 145, ""llama3.2:3b"": 139}",MISS,139,chain_pass1,MCAS_2006_9_28-v1,ARC-Challenge,C,True
+1331.065969003248,C,llama3.2:3b,escalated,0.6469,"{""qwen2.5:0.5b"": 93, ""llama3.2:3b"": 86}",MISS,86,chain_pass1,Mercury_SC_415473,ARC-Challenge,C,True
+723.0593929998577,B,llama3.2:3b,escalated,0.8344,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 88}",MISS,88,chain_pass1,Mercury_SC_402029,ARC-Challenge,D,False
+742.8159580013016,B) muscular movement,qwen2.5:0.5b,cheap,0.9753,"{""qwen2.5:0.5b"": 80}",MISS,80,chain_pass1,Mercury_7245840,ARC-Challenge,B,True
+393.4372329968028,C) It helps,qwen2.5:0.5b,cheap,0.999,"{""qwen2.5:0.5b"": 94}",MISS,94,chain_pass1,AKDE&ED_2008_4_19,ARC-Challenge,C,True
+1504.8053229984362,The correct answer is,llama3.2:3b,escalated,0.6011,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 90}",BYPASS,90,chain_pass1,MCAS_2006_9_34,ARC-Challenge,D,False
+1360.0251030002255,C,llama3.2:3b,escalated,0.4544,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",MISS,80,chain_pass1,Mercury_SC_413628,ARC-Challenge,C,True
+851.8554859911092,A,llama3.2:3b,escalated,0.4203,"{""qwen2.5:0.5b"": 77, ""llama3.2:3b"": 71}",BYPASS,71,chain_pass1,Mercury_SC_LBS10597,ARC-Challenge,A,True
+558.1375929905334,B,llama3.2:3b,escalated,0.6571,"{""qwen2.5:0.5b"": 124, ""llama3.2:3b"": 118}",MISS,118,chain_pass1,Mercury_416505,ARC-Challenge,B,True
+895.7848259888124,The correct answer is,llama3.2:3b,escalated,0.7619,"{""qwen2.5:0.5b"": 92, ""llama3.2:3b"": 88}",MISS,88,chain_pass1,Mercury_SC_415453,ARC-Challenge,A,False
+771.8542649963638,The correct answer is,llama3.2:3b,escalated,0.5544,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 100}",MISS,100,chain_pass1,Mercury_401428,ARC-Challenge,B,False
+527.3339000123087,D,llama3.2:3b,escalated,0.411,"{""qwen2.5:0.5b"": 128, ""llama3.2:3b"": 122}",MISS,122,chain_pass1,Mercury_7228358,ARC-Challenge,D,True
+563.1196670001373,C,llama3.2:3b,escalated,0.338,"{""qwen2.5:0.5b"": 152, ""llama3.2:3b"": 146}",MISS,146,chain_pass1,Mercury_416645,ARC-Challenge,D,False
+584.9278980022063,C,llama3.2:3b,escalated,0.42,"{""qwen2.5:0.5b"": 139, ""llama3.2:3b"": 133}",MISS,133,chain_pass1,Mercury_7168823,ARC-Challenge,D,False
+798.6710770055652,B,llama3.2:3b,escalated,0.9018,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",MISS,68,chain_pass1,Mercury_7082023,ARC-Challenge,B,True
+810.7003559998702,A,llama3.2:3b,escalated,0.4072,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 88}",MISS,88,chain_pass1,Mercury_7082443,ARC-Challenge,B,False
+553.2264560024487,B.,llama3.2:3b,escalated,0.5537,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 125}",MISS,125,chain_pass1,Mercury_SC_402121,ARC-Challenge,B,True
+656.2283340026625,The correct answer is,llama3.2:3b,escalated,0.8951,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 122}",MISS,122,chain_pass1,Mercury_LBS10933,ARC-Challenge,A,False
+679.8854319931706,B,llama3.2:3b,escalated,0.6034,"{""qwen2.5:0.5b"": 107, ""llama3.2:3b"": 102}",MISS,102,chain_pass1,Mercury_7249708,ARC-Challenge,B,True
+610.1374519930687,D.,llama3.2:3b,escalated,0.8742,"{""qwen2.5:0.5b"": 119, ""llama3.2:3b"": 113}",MISS,113,chain_pass1,Mercury_7102323,ARC-Challenge,D,True
+570.1477780094137,D,llama3.2:3b,escalated,0.5372,"{""qwen2.5:0.5b"": 101, ""llama3.2:3b"": 95}",MISS,95,chain_pass1,Mercury_416671,ARC-Challenge,D,True
+633.1368359969929,The correct answer is,llama3.2:3b,escalated,0.7768,"{""qwen2.5:0.5b"": 120, ""llama3.2:3b"": 107}",MISS,107,chain_pass1,Mercury_415086,ARC-Challenge,D,False
+805.9376640012488,D,llama3.2:3b,escalated,0.3602,"{""qwen2.5:0.5b"": 76, ""llama3.2:3b"": 70}",MISS,70,chain_pass1,VASoL_2009_3_2,ARC-Challenge,D,True
+557.8415470081381,B,llama3.2:3b,escalated,0.3825,"{""qwen2.5:0.5b"": 105, ""llama3.2:3b"": 99}",MISS,99,chain_pass1,Mercury_7032620,ARC-Challenge,B,True
+577.5613120058551,D.,llama3.2:3b,escalated,0.4115,"{""qwen2.5:0.5b"": 143, ""llama3.2:3b"": 138}",MISS,138,chain_pass1,LEAP_2011_8_10434,ARC-Challenge,B,False
+661.5957089961739,D,llama3.2:3b,escalated,0.7411,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",MISS,100,chain_pass1,Mercury_7174213,ARC-Challenge,D,True
+794.1284919943428,C,llama3.2:3b,escalated,0.4986,"{""qwen2.5:0.5b"": 78, ""llama3.2:3b"": 72}",MISS,72,chain_pass1,Mercury_7283833,ARC-Challenge,B,False
+634.2768089962192,C,llama3.2:3b,escalated,0.8097,"{""qwen2.5:0.5b"": 109, ""llama3.2:3b"": 103}",MISS,103,chain_pass1,Mercury_SC_414339,ARC-Challenge,C,True
+584.2997160070809,C.,llama3.2:3b,escalated,0.8152,"{""qwen2.5:0.5b"": 116, ""llama3.2:3b"": 111}",MISS,111,chain_pass1,Mercury_7221078,ARC-Challenge,C,True
+331.23654399241786,B) observe and,qwen2.5:0.5b,cheap,0.9748,"{""qwen2.5:0.5b"": 96}",MISS,96,chain_pass1,Mercury_SC_405937,ARC-Challenge,B,True
+119.25237700052094,B) biog,qwen2.5:0.5b,cheap,0.9662,"{""qwen2.5:0.5b"": 105}",MISS,105,chain_pass1,MCAS_2003_8_21,ARC-Challenge,B,True
+402.28579699760303,D,llama3.2:3b,escalated,0.5431,"{""qwen2.5:0.5b"": 121, ""llama3.2:3b"": 115}",MISS,115,chain_pass1,Mercury_7011130,ARC-Challenge,A,False
+587.004861998139,B),llama3.2:3b,escalated,0.8906,"{""qwen2.5:0.5b"": 87, ""llama3.2:3b"": 82}",MISS,82,chain_pass1,Mercury_191625,ARC-Challenge,D,False
+515.6847489997745,C,llama3.2:3b,escalated,0.4942,"{""qwen2.5:0.5b"": 115, ""llama3.2:3b"": 109}",MISS,109,chain_pass1,Mercury_7223143,ARC-Challenge,D,False
+545.7165989937494,C,llama3.2:3b,escalated,0.3893,"{""qwen2.5:0.5b"": 124, ""llama3.2:3b"": 118}",MISS,118,chain_pass1,NYSEDREGENTS_2012_8_28,ARC-Challenge,C,True
+521.0562290012604,B,llama3.2:3b,escalated,0.6605,"{""qwen2.5:0.5b"": 112, ""llama3.2:3b"": 106}",MISS,106,chain_pass1,MCAS_2014_5_13,ARC-Challenge,D,False
+530.8232000097632,B,llama3.2:3b,escalated,0.5897,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 124}",MISS,124,chain_pass1,MDSA_2009_5_25,ARC-Challenge,B,True
+697.1829850081122,C.,llama3.2:3b,escalated,0.5667,"{""qwen2.5:0.5b"": 95, ""llama3.2:3b"": 90}",MISS,90,chain_pass1,Mercury_SC_401277,ARC-Challenge,C,True
+564.1087359981611,B,llama3.2:3b,escalated,0.9244,"{""qwen2.5:0.5b"": 99, ""llama3.2:3b"": 93}",MISS,93,chain_pass1,Mercury_SC_416181,ARC-Challenge,B,True
+557.5621190073434,B,llama3.2:3b,escalated,0.3911,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",MISS,100,chain_pass1,Mercury_7131758,ARC-Challenge,A,False
+762.0080359920394,C,llama3.2:3b,escalated,0.9112,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 67}",MISS,67,chain_pass1,Mercury_7016310,ARC-Challenge,C,True
+2353.8405379949836,A),llama3.2:3b,escalated,0.2979,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 85}",MISS,85,chain_pass1,Mercury_SC_400404,ARC-Challenge,D,False
+1095.436396994046,C,llama3.2:3b,escalated,0.56,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",MISS,68,chain_pass1,Mercury_SC_LBS10664,ARC-Challenge,C,True
+270.57437199982814,D) time,qwen2.5:0.5b,cheap,0.9796,"{""qwen2.5:0.5b"": 113}",MISS,113,chain_pass1,Mercury_SC_409149,ARC-Easy,A,False
+132.80001099337824,A) semiper,qwen2.5:0.5b,cheap,0.9992,"{""qwen2.5:0.5b"": 97}",MISS,97,chain_pass1,Mercury_7194320,ARC-Easy,A,True
+480.2196399978129,D,llama3.2:3b,escalated,0.4915,"{""qwen2.5:0.5b"": 91, ""llama3.2:3b"": 85}",MISS,85,chain_pass1,Mercury_7084595,ARC-Easy,D,True
+611.774791002972,A),llama3.2:3b,escalated,0.8034,"{""qwen2.5:0.5b"": 125, ""llama3.2:3b"": 120}",MISS,120,chain_pass1,Mercury_7263655,ARC-Easy,A,True
+526.7920920014149,D,llama3.2:3b,escalated,0.8508,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 98}",BYPASS,98,chain_pass1,Mercury_SC_400609,ARC-Easy,D,True
+777.6033429981908,B,llama3.2:3b,escalated,0.4886,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 67}",MISS,67,chain_pass1,Mercury_7223948,ARC-Easy,B,True
+739.7893759916769,B,llama3.2:3b,escalated,0.9556,"{""qwen2.5:0.5b"": 79, ""llama3.2:3b"": 73}",MISS,73,chain_pass1,NCEOGA_2013_5_6,ARC-Easy,B,True
+628.0212119891075,The correct answer is,llama3.2:3b,escalated,0.5836,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 107}",MISS,107,chain_pass1,Mercury_7212048,ARC-Easy,A,False
+566.3743929908378,C,llama3.2:3b,escalated,0.6634,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",MISS,100,chain_pass1,WASL_2005_5_10,ARC-Easy,A,False
+564.1233349888353,B,llama3.2:3b,escalated,0.5006,"{""qwen2.5:0.5b"": 112, ""llama3.2:3b"": 106}",MISS,106,chain_pass1,MEAP_2005_8_15,ARC-Easy,A,False
+547.0106489956379,B,llama3.2:3b,escalated,0.3137,"{""qwen2.5:0.5b"": 132, ""llama3.2:3b"": 126}",MISS,126,chain_pass1,Mercury_7116358,ARC-Easy,B,True
+690.3414959961083,A,llama3.2:3b,escalated,0.6089,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",MISS,100,chain_pass1,Mercury_SC_400214,ARC-Easy,A,True
+773.3352340001147,A),llama3.2:3b,escalated,0.8982,"{""qwen2.5:0.5b"": 147, ""llama3.2:3b"": 142}",MISS,142,chain_pass1,MCAS_2005_9_9,ARC-Easy,A,True
+981.2010629975703,The correct answer is,llama3.2:3b,escalated,0.3582,"{""qwen2.5:0.5b"": 169, ""llama3.2:3b"": 161}",MISS,161,chain_pass1,MDSA_2010_5_19,ARC-Easy,B,False
+308.06968999968376,D) a change,qwen2.5:0.5b,cheap,0.9728,"{""qwen2.5:0.5b"": 115}",MISS,115,chain_pass1,Mercury_7041300,ARC-Easy,D,True
+1256.5788790088845,B,llama3.2:3b,escalated,0.3518,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",MISS,80,chain_pass1,Mercury_7068425,ARC-Easy,B,True
+678.7571019958705,A,llama3.2:3b,escalated,0.6026,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 105}",MISS,105,chain_pass1,Mercury_SC_410624,ARC-Easy,A,True
+1320.5068499955814,A),llama3.2:3b,escalated,0.5624,"{""qwen2.5:0.5b"": 77, ""llama3.2:3b"": 72}",MISS,72,chain_pass1,Mercury_184328,ARC-Easy,A,True
+469.3060329882428,C) phosphorus,qwen2.5:0.5b,cheap,0.9835,"{""qwen2.5:0.5b"": 85}",MISS,85,chain_pass1,MCAS_2006_9_2,ARC-Easy,C,True
+339.5549190026941,D) cell,qwen2.5:0.5b,cheap,0.9956,"{""qwen2.5:0.5b"": 71}",MISS,71,chain_pass1,Mercury_7211015,ARC-Easy,D,True
+313.0341509968275,B) flamm,qwen2.5:0.5b,cheap,0.9607,"{""qwen2.5:0.5b"": 76}",MISS,76,chain_pass1,Mercury_7018060,ARC-Easy,B,True
+931.6459050023695,C.,llama3.2:3b,escalated,0.8597,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 101}",BYPASS,101,chain_pass1,Mercury_7016363,ARC-Easy,C,True
+472.15632800362073,C) carbon dioxide,qwen2.5:0.5b,cheap,0.986,"{""qwen2.5:0.5b"": 76}",MISS,76,chain_pass1,ACTAAP_2014_7_12,ARC-Easy,C,True
+678.9537690056022,C.,llama3.2:3b,escalated,0.4456,"{""qwen2.5:0.5b"": 105, ""llama3.2:3b"": 100}",MISS,100,chain_pass1,Mercury_7219118,ARC-Easy,C,True
+309.6891999884974,C) carbon dioxide,qwen2.5:0.5b,cheap,0.9911,"{""qwen2.5:0.5b"": 118}",MISS,118,chain_pass1,Mercury_7207060,ARC-Easy,C,True
+1118.509328996879,A,llama3.2:3b,escalated,0.4208,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 83}",MISS,83,chain_pass1,ACTAAP_2007_7_30,ARC-Easy,A,True
+675.3506249951897,C,llama3.2:3b,escalated,0.3924,"{""qwen2.5:0.5b"": 144, ""llama3.2:3b"": 138}",MISS,138,chain_pass1,Mercury_401583,ARC-Easy,A,False
+783.781092002755,C.,llama3.2:3b,escalated,0.5211,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 84}",BYPASS,84,chain_pass1,Mercury_SC_401275,ARC-Easy,C,True
+440.66925199877005,C) luster,qwen2.5:0.5b,cheap,0.9633,"{""qwen2.5:0.5b"": 93}",MISS,93,chain_pass1,MCAS_2009_5_6512,ARC-Easy,C,True
+318.0403220030712,D) circulatory,qwen2.5:0.5b,cheap,0.9915,"{""qwen2.5:0.5b"": 80}",MISS,80,chain_pass1,Mercury_SC_401811,ARC-Easy,D,True
+528.436345004593,D,llama3.2:3b,escalated,0.5238,"{""qwen2.5:0.5b"": 122, ""llama3.2:3b"": 116}",MISS,116,chain_pass1,Mercury_7165200,ARC-Easy,D,True
+257.98731499526184,B) dormant,qwen2.5:0.5b,cheap,0.9956,"{""qwen2.5:0.5b"": 82}",MISS,82,chain_pass1,VASoL_2008_5_12,ARC-Easy,B,True
+617.5562399876071,C,llama3.2:3b,escalated,0.5185,"{""qwen2.5:0.5b"": 100, ""llama3.2:3b"": 94}",MISS,94,chain_pass1,Mercury_7268275,ARC-Easy,A,False
+377.4269030109281,D) sound,qwen2.5:0.5b,cheap,0.9817,"{""qwen2.5:0.5b"": 74}",MISS,74,chain_pass1,NYSEDREGENTS_2010_4_3,ARC-Easy,D,True
+1305.969823995838,C,llama3.2:3b,escalated,0.5029,"{""qwen2.5:0.5b"": 79, ""llama3.2:3b"": 73}",MISS,73,chain_pass1,Mercury_7263428,ARC-Easy,C,True
+428.7108510034159,C) digestion,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 85}",MISS,85,chain_pass1,TIMSS_2007_8_pg26,ARC-Easy,C,True
+1367.7511119894916,C.,llama3.2:3b,escalated,0.332,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 93}",MISS,93,chain_pass1,ACTAAP_2007_7_2,ARC-Easy,C,True
+1207.0758400077466,D,llama3.2:3b,escalated,0.4223,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",MISS,68,chain_pass1,MCAS_8_2014_21,ARC-Easy,D,True
+1113.2636770053068,D,llama3.2:3b,escalated,0.5563,"{""qwen2.5:0.5b"": 72, ""llama3.2:3b"": 66}",MISS,66,chain_pass1,TIMSS_2003_4_pg81,ARC-Easy,D,True
+566.6983800037997,C,llama3.2:3b,escalated,0.6507,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 92}",MISS,92,chain_pass1,ACTAAP_2010_7_10,ARC-Easy,C,True
+274.22395400935784,B) quas,qwen2.5:0.5b,cheap,0.9743,"{""qwen2.5:0.5b"": 106}",MISS,106,chain_pass1,Mercury_7043680,ARC-Easy,B,True
+842.107599004521,B.,llama3.2:3b,escalated,0.4915,"{""qwen2.5:0.5b"": 83, ""llama3.2:3b"": 78}",BYPASS,78,chain_pass1,Mercury_SC_407706,ARC-Easy,B,True
+958.9665889943717,C,llama3.2:3b,escalated,0.5045,"{""qwen2.5:0.5b"": 85, ""llama3.2:3b"": 79}",MISS,79,chain_pass1,Mercury_7064015,ARC-Easy,D,False
+906.9701999978861,B,llama3.2:3b,escalated,0.7393,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 67}",MISS,67,chain_pass1,ACTAAP_2009_5_1,ARC-Easy,A,False
+562.8579859912861,B,llama3.2:3b,escalated,0.5244,"{""qwen2.5:0.5b"": 134, ""llama3.2:3b"": 128}",MISS,128,chain_pass1,Mercury_SC_400702,ARC-Easy,B,True
+244.91975600540172,A) intestines,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 90}",MISS,90,chain_pass1,Mercury_7074988,ARC-Easy,A,True
+138.0903480021516,D) genetic engineering,qwen2.5:0.5b,cheap,0.9975,"{""qwen2.5:0.5b"": 90}",MISS,90,chain_pass1,NYSEDREGENTS_2015_8_8,ARC-Easy,D,True
+669.8727780021727,A) 1,llama3.2:3b,escalated,0.6324,"{""qwen2.5:0.5b"": 85, ""llama3.2:3b"": 81}",MISS,81,chain_pass1,Mercury_SC_402124,ARC-Easy,A,True
+461.0577179992106,C) genetic drift,qwen2.5:0.5b,cheap,0.9844,"{""qwen2.5:0.5b"": 101}",MISS,101,chain_pass1,Mercury_7239365,ARC-Easy,C,True
+282.4735449976288,B) odor,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 74}",MISS,74,chain_pass1,NYSEDREGENTS_2008_4_2,ARC-Easy,B,True
+594.6197110024514,D,llama3.2:3b,escalated,0.5928,"{""qwen2.5:0.5b"": 88, ""llama3.2:3b"": 82}",MISS,82,chain_pass1,Mercury_7222863,ARC-Easy,D,True
+791.5418220072752,B,llama3.2:3b,escalated,0.6852,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 88}",MISS,88,chain_pass1,Mercury_411731,ARC-Easy,B,True
+770.7713589916239,C,llama3.2:3b,escalated,0.88,"{""qwen2.5:0.5b"": 108, ""llama3.2:3b"": 102}",MISS,102,chain_pass1,Mercury_7136150,ARC-Easy,C,True
+320.4070270003285,B) trees can,qwen2.5:0.5b,cheap,0.9618,"{""qwen2.5:0.5b"": 87}",MISS,87,chain_pass1,Mercury_SC_400406,ARC-Easy,B,True
+1150.7876600080635,B,llama3.2:3b,escalated,0.3569,"{""qwen2.5:0.5b"": 90, ""llama3.2:3b"": 85}",MISS,85,chain_pass1,Mercury_401337,ARC-Easy,C,False
+990.4715519951424,"A
+The best",llama3.2:3b,escalated,0.7271,"{""qwen2.5:0.5b"": 138, ""llama3.2:3b"": 133}",MISS,133,chain_pass1,LEAP_2006_8_10411,ARC-Easy,A,True
+1167.2453509963816,B,llama3.2:3b,escalated,0.9546,"{""qwen2.5:0.5b"": 88, ""llama3.2:3b"": 82}",MISS,82,chain_pass1,Mercury_7109690,ARC-Easy,B,True
+693.8305130024673,B,llama3.2:3b,escalated,0.6223,"{""qwen2.5:0.5b"": 140, ""llama3.2:3b"": 133}",MISS,133,chain_pass1,MCAS_2004_8_2,ARC-Easy,C,False
+905.4474759905133,A,llama3.2:3b,escalated,0.674,"{""qwen2.5:0.5b"": 93, ""llama3.2:3b"": 87}",MISS,87,chain_pass1,Mercury_SC_407164,ARC-Easy,D,False
+1450.9690950071672,B.,llama3.2:3b,escalated,0.9325,"{""qwen2.5:0.5b"": 79, ""llama3.2:3b"": 74}",MISS,74,chain_pass1,Mercury_7215863,ARC-Easy,B,True
+44.108098998549394,C,llama3.2:3b,escalated,0.3888,"{""qwen2.5:0.5b"": 97, ""llama3.2:3b"": 91}",HIT_EXACT,91,chain_pass2,Mercury_7015540,ARC-Challenge,B,False
+35.37585098820273,C,llama3.2:3b,escalated,0.8941,"{""qwen2.5:0.5b"": 108, ""llama3.2:3b"": 102}",HIT_EXACT,102,chain_pass2,Mercury_7139650,ARC-Challenge,C,True
+18.55350099503994,C,llama3.2:3b,escalated,0.4226,"{""qwen2.5:0.5b"": 113, ""llama3.2:3b"": 107}",HIT_EXACT,107,chain_pass2,Mercury_7159250,ARC-Challenge,C,True
+33.566787009476684,The correct answer is,llama3.2:3b,escalated,0.5539,"{""qwen2.5:0.5b"": 139, ""llama3.2:3b"": 134}",HIT_EXACT,134,chain_pass2,AIMS_2009_8_14,ARC-Challenge,A,False
+27.197065006475896,D,llama3.2:3b,escalated,0.5841,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 98}",HIT_EXACT,98,chain_pass2,Mercury_7271513,ARC-Challenge,D,True
+9.55828199221287,D,llama3.2:3b,escalated,0.649,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",HIT_EXACT,80,chain_pass2,Mercury_7213325,ARC-Challenge,D,True
+14.312352010165341,B.,llama3.2:3b,escalated,0.8344,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 89}",HIT_EXACT,89,chain_pass2,Mercury_416376,ARC-Challenge,D,False
+15.64191399666015,A],llama3.2:3b,escalated,0.4049,"{""qwen2.5:0.5b"": 92, ""llama3.2:3b"": 87}",HIT_EXACT,87,chain_pass2,Mercury_SC_401656,ARC-Challenge,A,True
+13.092975001200102,D) Observe,qwen2.5:0.5b,cheap,0.9939,"{""qwen2.5:0.5b"": 114}",HIT_EXACT,114,chain_pass2,Mercury_SC_409245,ARC-Challenge,D,True
+11.71372301178053,B) Underground coal,qwen2.5:0.5b,cheap,0.9758,"{""qwen2.5:0.5b"": 111}",HIT_EXACT,111,chain_pass2,MDSA_2012_8_16,ARC-Challenge,B,True
+8.922765002353117,The correct answer is,llama3.2:3b,escalated,0.6741,"{""qwen2.5:0.5b"": 131, ""llama3.2:3b"": 128}",HIT_EXACT,128,chain_pass2,ACTAAP_2009_7_8,ARC-Challenge,D,False
+8.633464007289149,B,llama3.2:3b,escalated,0.4921,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 105}",HIT_EXACT,105,chain_pass2,Mercury_7042945,ARC-Challenge,B,True
+11.032112000975758,C,llama3.2:3b,escalated,0.3828,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 92}",HIT_EXACT,92,chain_pass2,MDSA_2008_8_20,ARC-Challenge,C,True
+15.169040998443961,C.,llama3.2:3b,escalated,0.3962,"{""qwen2.5:0.5b"": 115, ""llama3.2:3b"": 110}",HIT_EXACT,110,chain_pass2,Mercury_7230388,ARC-Challenge,D,False
+18.701394001254812,D,llama3.2:3b,escalated,0.5213,"{""qwen2.5:0.5b"": 110, ""llama3.2:3b"": 104}",HIT_EXACT,104,chain_pass2,MCAS_2004_5_11,ARC-Challenge,D,True
+11.320377001538873,B) specialized cells,qwen2.5:0.5b,cheap,0.9775,"{""qwen2.5:0.5b"": 80}",HIT_EXACT,80,chain_pass2,Mercury_7206553,ARC-Challenge,D,False
+8.63197298895102,D,llama3.2:3b,escalated,0.4822,"{""qwen2.5:0.5b"": 96, ""llama3.2:3b"": 91}",HIT_EXACT,91,chain_pass2,Mercury_184363,ARC-Challenge,D,True
+11.775357997976243,C,llama3.2:3b,escalated,0.9419,"{""qwen2.5:0.5b"": 145, ""llama3.2:3b"": 139}",HIT_EXACT,139,chain_pass2,MCAS_2006_9_28-v1,ARC-Challenge,C,True
+7.373642991296947,C,llama3.2:3b,escalated,0.6469,"{""qwen2.5:0.5b"": 93, ""llama3.2:3b"": 86}",HIT_EXACT,86,chain_pass2,Mercury_SC_415473,ARC-Challenge,C,True
+16.145688001415692,B,llama3.2:3b,escalated,0.8344,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 88}",HIT_EXACT,88,chain_pass2,Mercury_SC_402029,ARC-Challenge,D,False
+16.34183900023345,B) muscular movement,qwen2.5:0.5b,cheap,0.9753,"{""qwen2.5:0.5b"": 80}",HIT_EXACT,80,chain_pass2,Mercury_7245840,ARC-Challenge,B,True
+13.381896002101712,C) It helps,qwen2.5:0.5b,cheap,0.999,"{""qwen2.5:0.5b"": 94}",HIT_EXACT,94,chain_pass2,AKDE&ED_2008_4_19,ARC-Challenge,C,True
+1256.7789849999826,The correct answer is,llama3.2:3b,escalated,0.6468,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 90}",BYPASS,90,chain_pass2,MCAS_2006_9_34,ARC-Challenge,D,False
+11.167628996190615,C,llama3.2:3b,escalated,0.4544,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",HIT_EXACT,80,chain_pass2,Mercury_SC_413628,ARC-Challenge,C,True
+997.707944989088,A,llama3.2:3b,escalated,0.4282,"{""qwen2.5:0.5b"": 77, ""llama3.2:3b"": 71}",BYPASS,71,chain_pass2,Mercury_SC_LBS10597,ARC-Challenge,A,True
+29.000766997341998,B,llama3.2:3b,escalated,0.6571,"{""qwen2.5:0.5b"": 124, ""llama3.2:3b"": 118}",HIT_EXACT,118,chain_pass2,Mercury_416505,ARC-Challenge,B,True
+23.75089901033789,The correct answer is,llama3.2:3b,escalated,0.7619,"{""qwen2.5:0.5b"": 92, ""llama3.2:3b"": 88}",HIT_EXACT,88,chain_pass2,Mercury_SC_415453,ARC-Challenge,A,False
+27.822875999845564,The correct answer is,llama3.2:3b,escalated,0.5544,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 100}",HIT_EXACT,100,chain_pass2,Mercury_401428,ARC-Challenge,B,False
+23.197576010716148,D,llama3.2:3b,escalated,0.411,"{""qwen2.5:0.5b"": 128, ""llama3.2:3b"": 122}",HIT_EXACT,122,chain_pass2,Mercury_7228358,ARC-Challenge,D,True
+48.552004009252414,C,llama3.2:3b,escalated,0.338,"{""qwen2.5:0.5b"": 152, ""llama3.2:3b"": 146}",HIT_EXACT,146,chain_pass2,Mercury_416645,ARC-Challenge,D,False
+23.491129992180504,C,llama3.2:3b,escalated,0.42,"{""qwen2.5:0.5b"": 139, ""llama3.2:3b"": 133}",HIT_EXACT,133,chain_pass2,Mercury_7168823,ARC-Challenge,D,False
+14.450171001954004,B,llama3.2:3b,escalated,0.9018,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",HIT_EXACT,68,chain_pass2,Mercury_7082023,ARC-Challenge,B,True
+16.59268600633368,A,llama3.2:3b,escalated,0.4072,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 88}",HIT_EXACT,88,chain_pass2,Mercury_7082443,ARC-Challenge,B,False
+17.623603009269573,B.,llama3.2:3b,escalated,0.5537,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 125}",HIT_EXACT,125,chain_pass2,Mercury_SC_402121,ARC-Challenge,B,True
+15.380027005448937,The correct answer is,llama3.2:3b,escalated,0.8951,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 122}",HIT_EXACT,122,chain_pass2,Mercury_LBS10933,ARC-Challenge,A,False
+12.275829998543486,B,llama3.2:3b,escalated,0.6034,"{""qwen2.5:0.5b"": 107, ""llama3.2:3b"": 102}",HIT_EXACT,102,chain_pass2,Mercury_7249708,ARC-Challenge,B,True
+11.611844005528837,D.,llama3.2:3b,escalated,0.8742,"{""qwen2.5:0.5b"": 119, ""llama3.2:3b"": 113}",HIT_EXACT,113,chain_pass2,Mercury_7102323,ARC-Challenge,D,True
+10.380471008829772,D,llama3.2:3b,escalated,0.5372,"{""qwen2.5:0.5b"": 101, ""llama3.2:3b"": 95}",HIT_EXACT,95,chain_pass2,Mercury_416671,ARC-Challenge,D,True
+13.760094007011503,The correct answer is,llama3.2:3b,escalated,0.7768,"{""qwen2.5:0.5b"": 120, ""llama3.2:3b"": 107}",HIT_EXACT,107,chain_pass2,Mercury_415086,ARC-Challenge,D,False
+11.787756011472084,D,llama3.2:3b,escalated,0.3602,"{""qwen2.5:0.5b"": 76, ""llama3.2:3b"": 70}",HIT_EXACT,70,chain_pass2,VASoL_2009_3_2,ARC-Challenge,D,True
+10.642271998221986,B,llama3.2:3b,escalated,0.3825,"{""qwen2.5:0.5b"": 105, ""llama3.2:3b"": 99}",HIT_EXACT,99,chain_pass2,Mercury_7032620,ARC-Challenge,B,True
+8.546198005205952,D.,llama3.2:3b,escalated,0.4115,"{""qwen2.5:0.5b"": 143, ""llama3.2:3b"": 138}",HIT_EXACT,138,chain_pass2,LEAP_2011_8_10434,ARC-Challenge,B,False
+16.6254259966081,D,llama3.2:3b,escalated,0.7411,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",HIT_EXACT,100,chain_pass2,Mercury_7174213,ARC-Challenge,D,True
+7.7610070002265275,C,llama3.2:3b,escalated,0.4986,"{""qwen2.5:0.5b"": 78, ""llama3.2:3b"": 72}",HIT_EXACT,72,chain_pass2,Mercury_7283833,ARC-Challenge,B,False
+12.254142013262026,C,llama3.2:3b,escalated,0.8097,"{""qwen2.5:0.5b"": 109, ""llama3.2:3b"": 103}",HIT_EXACT,103,chain_pass2,Mercury_SC_414339,ARC-Challenge,C,True
+12.265676996321417,C.,llama3.2:3b,escalated,0.8152,"{""qwen2.5:0.5b"": 116, ""llama3.2:3b"": 111}",HIT_EXACT,111,chain_pass2,Mercury_7221078,ARC-Challenge,C,True
+7.410760998027399,B) observe and,qwen2.5:0.5b,cheap,0.9748,"{""qwen2.5:0.5b"": 96}",HIT_EXACT,96,chain_pass2,Mercury_SC_405937,ARC-Challenge,B,True
+14.977119994000532,B) biog,qwen2.5:0.5b,cheap,0.9662,"{""qwen2.5:0.5b"": 105}",HIT_EXACT,105,chain_pass2,MCAS_2003_8_21,ARC-Challenge,B,True
+16.263099998468533,D,llama3.2:3b,escalated,0.5431,"{""qwen2.5:0.5b"": 121, ""llama3.2:3b"": 115}",HIT_EXACT,115,chain_pass2,Mercury_7011130,ARC-Challenge,A,False
+9.877139003947377,B),llama3.2:3b,escalated,0.8906,"{""qwen2.5:0.5b"": 87, ""llama3.2:3b"": 82}",HIT_EXACT,82,chain_pass2,Mercury_191625,ARC-Challenge,D,False
+12.36058799258899,C,llama3.2:3b,escalated,0.4942,"{""qwen2.5:0.5b"": 115, ""llama3.2:3b"": 109}",HIT_EXACT,109,chain_pass2,Mercury_7223143,ARC-Challenge,D,False
+6.37744199775625,C,llama3.2:3b,escalated,0.3893,"{""qwen2.5:0.5b"": 124, ""llama3.2:3b"": 118}",HIT_EXACT,118,chain_pass2,NYSEDREGENTS_2012_8_28,ARC-Challenge,C,True
+10.732900002039969,B,llama3.2:3b,escalated,0.6605,"{""qwen2.5:0.5b"": 112, ""llama3.2:3b"": 106}",HIT_EXACT,106,chain_pass2,MCAS_2014_5_13,ARC-Challenge,D,False
+16.675673992722295,B,llama3.2:3b,escalated,0.5897,"{""qwen2.5:0.5b"": 130, ""llama3.2:3b"": 124}",HIT_EXACT,124,chain_pass2,MDSA_2009_5_25,ARC-Challenge,B,True
+9.657282003900036,C.,llama3.2:3b,escalated,0.5667,"{""qwen2.5:0.5b"": 95, ""llama3.2:3b"": 90}",HIT_EXACT,90,chain_pass2,Mercury_SC_401277,ARC-Challenge,C,True
+10.22041100077331,B,llama3.2:3b,escalated,0.9244,"{""qwen2.5:0.5b"": 99, ""llama3.2:3b"": 93}",HIT_EXACT,93,chain_pass2,Mercury_SC_416181,ARC-Challenge,B,True
+12.398245991789736,B,llama3.2:3b,escalated,0.3911,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",HIT_EXACT,100,chain_pass2,Mercury_7131758,ARC-Challenge,A,False
+10.729615998570807,C,llama3.2:3b,escalated,0.9112,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 67}",HIT_EXACT,67,chain_pass2,Mercury_7016310,ARC-Challenge,C,True
+6.893236000905745,A),llama3.2:3b,escalated,0.2979,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 85}",HIT_EXACT,85,chain_pass2,Mercury_SC_400404,ARC-Challenge,D,False
+9.959096001693979,C,llama3.2:3b,escalated,0.56,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",HIT_EXACT,68,chain_pass2,Mercury_SC_LBS10664,ARC-Challenge,C,True
+14.01152100879699,D) time,qwen2.5:0.5b,cheap,0.9796,"{""qwen2.5:0.5b"": 113}",HIT_EXACT,113,chain_pass2,Mercury_SC_409149,ARC-Easy,A,False
+11.807002010755241,A) semiper,qwen2.5:0.5b,cheap,0.9992,"{""qwen2.5:0.5b"": 97}",HIT_EXACT,97,chain_pass2,Mercury_7194320,ARC-Easy,A,True
+8.007950993487611,D,llama3.2:3b,escalated,0.4915,"{""qwen2.5:0.5b"": 91, ""llama3.2:3b"": 85}",HIT_EXACT,85,chain_pass2,Mercury_7084595,ARC-Easy,D,True
+11.023246988770552,A),llama3.2:3b,escalated,0.8034,"{""qwen2.5:0.5b"": 125, ""llama3.2:3b"": 120}",HIT_EXACT,120,chain_pass2,Mercury_7263655,ARC-Easy,A,True
+506.09208599780686,D,llama3.2:3b,escalated,0.8508,"{""qwen2.5:0.5b"": 104, ""llama3.2:3b"": 98}",BYPASS,98,chain_pass2,Mercury_SC_400609,ARC-Easy,D,True
+17.72641700517852,B,llama3.2:3b,escalated,0.4886,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 67}",HIT_EXACT,67,chain_pass2,Mercury_7223948,ARC-Easy,B,True
+14.491559006273746,B,llama3.2:3b,escalated,0.9556,"{""qwen2.5:0.5b"": 79, ""llama3.2:3b"": 73}",HIT_EXACT,73,chain_pass2,NCEOGA_2013_5_6,ARC-Easy,B,True
+28.97752598801162,The correct answer is,llama3.2:3b,escalated,0.5836,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 107}",HIT_EXACT,107,chain_pass2,Mercury_7212048,ARC-Easy,A,False
+34.75382899341639,C,llama3.2:3b,escalated,0.6634,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",HIT_EXACT,100,chain_pass2,WASL_2005_5_10,ARC-Easy,A,False
+19.359288009582087,B,llama3.2:3b,escalated,0.5006,"{""qwen2.5:0.5b"": 112, ""llama3.2:3b"": 106}",HIT_EXACT,106,chain_pass2,MEAP_2005_8_15,ARC-Easy,A,False
+18.90122299664654,B,llama3.2:3b,escalated,0.3137,"{""qwen2.5:0.5b"": 132, ""llama3.2:3b"": 126}",HIT_EXACT,126,chain_pass2,Mercury_7116358,ARC-Easy,B,True
+22.547746004420333,A,llama3.2:3b,escalated,0.6089,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 100}",HIT_EXACT,100,chain_pass2,Mercury_SC_400214,ARC-Easy,A,True
+31.437530007679015,A),llama3.2:3b,escalated,0.8982,"{""qwen2.5:0.5b"": 147, ""llama3.2:3b"": 142}",HIT_EXACT,142,chain_pass2,MCAS_2005_9_9,ARC-Easy,A,True
+39.267258005565964,The correct answer is,llama3.2:3b,escalated,0.3582,"{""qwen2.5:0.5b"": 169, ""llama3.2:3b"": 161}",HIT_EXACT,161,chain_pass2,MDSA_2010_5_19,ARC-Easy,B,False
+23.6099820031086,D) a change,qwen2.5:0.5b,cheap,0.9728,"{""qwen2.5:0.5b"": 115}",HIT_EXACT,115,chain_pass2,Mercury_7041300,ARC-Easy,D,True
+12.605620999238454,B,llama3.2:3b,escalated,0.3518,"{""qwen2.5:0.5b"": 86, ""llama3.2:3b"": 80}",HIT_EXACT,80,chain_pass2,Mercury_7068425,ARC-Easy,B,True
+19.385393999982625,A,llama3.2:3b,escalated,0.6026,"{""qwen2.5:0.5b"": 111, ""llama3.2:3b"": 105}",HIT_EXACT,105,chain_pass2,Mercury_SC_410624,ARC-Easy,A,True
+9.507417998975143,A),llama3.2:3b,escalated,0.5624,"{""qwen2.5:0.5b"": 77, ""llama3.2:3b"": 72}",HIT_EXACT,72,chain_pass2,Mercury_184328,ARC-Easy,A,True
+10.225721009192057,C) phosphorus,qwen2.5:0.5b,cheap,0.9835,"{""qwen2.5:0.5b"": 85}",HIT_EXACT,85,chain_pass2,MCAS_2006_9_2,ARC-Easy,C,True
+11.6146529908292,D) cell,qwen2.5:0.5b,cheap,0.9956,"{""qwen2.5:0.5b"": 71}",HIT_EXACT,71,chain_pass2,Mercury_7211015,ARC-Easy,D,True
+12.610838006366976,B) flamm,qwen2.5:0.5b,cheap,0.9607,"{""qwen2.5:0.5b"": 76}",HIT_EXACT,76,chain_pass2,Mercury_7018060,ARC-Easy,B,True
+695.1222339994274,C.,llama3.2:3b,escalated,0.8476,"{""qwen2.5:0.5b"": 106, ""llama3.2:3b"": 101}",BYPASS,101,chain_pass2,Mercury_7016363,ARC-Easy,C,True
+43.0819640023401,C) carbon dioxide,qwen2.5:0.5b,cheap,0.986,"{""qwen2.5:0.5b"": 76}",HIT_EXACT,76,chain_pass2,ACTAAP_2014_7_12,ARC-Easy,C,True
+25.482600001851097,C.,llama3.2:3b,escalated,0.4456,"{""qwen2.5:0.5b"": 105, ""llama3.2:3b"": 100}",HIT_EXACT,100,chain_pass2,Mercury_7219118,ARC-Easy,C,True
+53.54033199546393,C) carbon dioxide,qwen2.5:0.5b,cheap,0.9911,"{""qwen2.5:0.5b"": 118}",HIT_EXACT,118,chain_pass2,Mercury_7207060,ARC-Easy,C,True
+22.260800004005432,A,llama3.2:3b,escalated,0.4208,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 83}",HIT_EXACT,83,chain_pass2,ACTAAP_2007_7_30,ARC-Easy,A,True
+39.7184220055351,C,llama3.2:3b,escalated,0.3924,"{""qwen2.5:0.5b"": 144, ""llama3.2:3b"": 138}",HIT_EXACT,138,chain_pass2,Mercury_401583,ARC-Easy,A,False
+640.1853720017243,C.,llama3.2:3b,escalated,0.5211,"{""qwen2.5:0.5b"": 89, ""llama3.2:3b"": 84}",BYPASS,84,chain_pass2,Mercury_SC_401275,ARC-Easy,C,True
+33.56768799130805,C) luster,qwen2.5:0.5b,cheap,0.9633,"{""qwen2.5:0.5b"": 93}",HIT_EXACT,93,chain_pass2,MCAS_2009_5_6512,ARC-Easy,C,True
+12.405834990204312,D) circulatory,qwen2.5:0.5b,cheap,0.9915,"{""qwen2.5:0.5b"": 80}",HIT_EXACT,80,chain_pass2,Mercury_SC_401811,ARC-Easy,D,True
+31.135999990510754,D,llama3.2:3b,escalated,0.5238,"{""qwen2.5:0.5b"": 122, ""llama3.2:3b"": 116}",HIT_EXACT,116,chain_pass2,Mercury_7165200,ARC-Easy,D,True
+14.687024988234043,B) dormant,qwen2.5:0.5b,cheap,0.9956,"{""qwen2.5:0.5b"": 82}",HIT_EXACT,82,chain_pass2,VASoL_2008_5_12,ARC-Easy,B,True
+22.331872998620383,C,llama3.2:3b,escalated,0.5185,"{""qwen2.5:0.5b"": 100, ""llama3.2:3b"": 94}",HIT_EXACT,94,chain_pass2,Mercury_7268275,ARC-Easy,A,False
+17.04533900192473,D) sound,qwen2.5:0.5b,cheap,0.9817,"{""qwen2.5:0.5b"": 74}",HIT_EXACT,74,chain_pass2,NYSEDREGENTS_2010_4_3,ARC-Easy,D,True
+25.76952199160587,C,llama3.2:3b,escalated,0.5029,"{""qwen2.5:0.5b"": 79, ""llama3.2:3b"": 73}",HIT_EXACT,73,chain_pass2,Mercury_7263428,ARC-Easy,C,True
+27.54800399998203,C) digestion,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 85}",HIT_EXACT,85,chain_pass2,TIMSS_2007_8_pg26,ARC-Easy,C,True
+11.029136992874555,C.,llama3.2:3b,escalated,0.332,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 93}",HIT_EXACT,93,chain_pass2,ACTAAP_2007_7_2,ARC-Easy,C,True
+11.916025003301911,D,llama3.2:3b,escalated,0.4223,"{""qwen2.5:0.5b"": 74, ""llama3.2:3b"": 68}",HIT_EXACT,68,chain_pass2,MCAS_8_2014_21,ARC-Easy,D,True
+15.564468005322851,D,llama3.2:3b,escalated,0.5563,"{""qwen2.5:0.5b"": 72, ""llama3.2:3b"": 66}",HIT_EXACT,66,chain_pass2,TIMSS_2003_4_pg81,ARC-Easy,D,True
+15.840062013012357,C,llama3.2:3b,escalated,0.6507,"{""qwen2.5:0.5b"": 98, ""llama3.2:3b"": 92}",HIT_EXACT,92,chain_pass2,ACTAAP_2010_7_10,ARC-Easy,C,True
+12.966410009539686,B) quas,qwen2.5:0.5b,cheap,0.9743,"{""qwen2.5:0.5b"": 106}",HIT_EXACT,106,chain_pass2,Mercury_7043680,ARC-Easy,B,True
+948.8397410023026,B.,llama3.2:3b,escalated,0.5119,"{""qwen2.5:0.5b"": 83, ""llama3.2:3b"": 78}",BYPASS,78,chain_pass2,Mercury_SC_407706,ARC-Easy,B,True
+14.488960994640365,C,llama3.2:3b,escalated,0.5045,"{""qwen2.5:0.5b"": 85, ""llama3.2:3b"": 79}",HIT_EXACT,79,chain_pass2,Mercury_7064015,ARC-Easy,D,False
+12.162012993940152,B,llama3.2:3b,escalated,0.7393,"{""qwen2.5:0.5b"": 73, ""llama3.2:3b"": 67}",HIT_EXACT,67,chain_pass2,ACTAAP_2009_5_1,ARC-Easy,A,False
+51.85480999352876,B,llama3.2:3b,escalated,0.5244,"{""qwen2.5:0.5b"": 134, ""llama3.2:3b"": 128}",HIT_EXACT,128,chain_pass2,Mercury_SC_400702,ARC-Easy,B,True
+23.851243997341953,A) intestines,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 90}",HIT_EXACT,90,chain_pass2,Mercury_7074988,ARC-Easy,A,True
+18.376887994236313,D) genetic engineering,qwen2.5:0.5b,cheap,0.9975,"{""qwen2.5:0.5b"": 90}",HIT_EXACT,90,chain_pass2,NYSEDREGENTS_2015_8_8,ARC-Easy,D,True
+19.52741299464833,A) 1,llama3.2:3b,escalated,0.6324,"{""qwen2.5:0.5b"": 85, ""llama3.2:3b"": 81}",HIT_EXACT,81,chain_pass2,Mercury_SC_402124,ARC-Easy,A,True
+18.246905005071312,C) genetic drift,qwen2.5:0.5b,cheap,0.9844,"{""qwen2.5:0.5b"": 101}",HIT_EXACT,101,chain_pass2,Mercury_7239365,ARC-Easy,C,True
+12.063225003657863,B) odor,qwen2.5:0.5b,cheap,1.0,"{""qwen2.5:0.5b"": 74}",HIT_EXACT,74,chain_pass2,NYSEDREGENTS_2008_4_2,ARC-Easy,B,True
+15.233304002322257,D,llama3.2:3b,escalated,0.5928,"{""qwen2.5:0.5b"": 88, ""llama3.2:3b"": 82}",HIT_EXACT,82,chain_pass2,Mercury_7222863,ARC-Easy,D,True
+10.219022995443083,B,llama3.2:3b,escalated,0.6852,"{""qwen2.5:0.5b"": 94, ""llama3.2:3b"": 88}",HIT_EXACT,88,chain_pass2,Mercury_411731,ARC-Easy,B,True
+7.010129003901966,C,llama3.2:3b,escalated,0.88,"{""qwen2.5:0.5b"": 108, ""llama3.2:3b"": 102}",HIT_EXACT,102,chain_pass2,Mercury_7136150,ARC-Easy,C,True
+5.350649997126311,B) trees can,qwen2.5:0.5b,cheap,0.9618,"{""qwen2.5:0.5b"": 87}",HIT_EXACT,87,chain_pass2,Mercury_SC_400406,ARC-Easy,B,True
+6.470424996223301,B,llama3.2:3b,escalated,0.3569,"{""qwen2.5:0.5b"": 90, ""llama3.2:3b"": 85}",HIT_EXACT,85,chain_pass2,Mercury_401337,ARC-Easy,C,False
+8.286838012281805,"A
+The best",llama3.2:3b,escalated,0.7271,"{""qwen2.5:0.5b"": 138, ""llama3.2:3b"": 133}",HIT_EXACT,133,chain_pass2,LEAP_2006_8_10411,ARC-Easy,A,True
+5.002653997507878,B,llama3.2:3b,escalated,0.9546,"{""qwen2.5:0.5b"": 88, ""llama3.2:3b"": 82}",HIT_EXACT,82,chain_pass2,Mercury_7109690,ARC-Easy,B,True
+7.878252989030443,B,llama3.2:3b,escalated,0.6223,"{""qwen2.5:0.5b"": 140, ""llama3.2:3b"": 133}",HIT_EXACT,133,chain_pass2,MCAS_2004_8_2,ARC-Easy,C,False
+5.527767003513873,A,llama3.2:3b,escalated,0.674,"{""qwen2.5:0.5b"": 93, ""llama3.2:3b"": 87}",HIT_EXACT,87,chain_pass2,Mercury_SC_407164,ARC-Easy,D,False
+5.7828149874694645,B.,llama3.2:3b,escalated,0.9325,"{""qwen2.5:0.5b"": 79, ""llama3.2:3b"": 74}",HIT_EXACT,74,chain_pass2,Mercury_7215863,ARC-Easy,B,True

@@ -1,0 +1,96 @@
+{
+  "n_questions": 120,
+  "budget": 0.02,
+  "held_out_fresh": true,
+  "health": {
+    "status": "ok",
+    "version": "0.1.0",
+    "cheap_model": "qwen2.5:0.5b",
+    "strong_model": "llama3.2:3b",
+    "scorer": "logprob",
+    "calibrated": true,
+    "policy": "built-in",
+    "policy_rules": 0,
+    "fallback": true,
+    "auth": "none",
+    "rate_limit_rpm": 0.0,
+    "circuits": {},
+    "upstream": "ok",
+    "veracache": "off"
+  },
+  "phases": {
+    "cheap_only": {
+      "accuracy": 0.475,
+      "latency_p50_ms": 243.7491324963048,
+      "latency_p95_ms": 365.7288795511704,
+      "total_s": 45.475634810951306,
+      "by_split_accuracy": {
+        "ARC-Challenge": 0.3333333333333333,
+        "ARC-Easy": 0.6166666666666667
+      }
+    },
+    "strong_only": {
+      "accuracy": 0.6666666666666666,
+      "latency_p50_ms": 538.6095839930931,
+      "latency_p95_ms": 1024.8902282452034,
+      "total_s": 84.70942431389994,
+      "by_split_accuracy": {
+        "ARC-Challenge": 0.5833333333333334,
+        "ARC-Easy": 0.75
+      }
+    },
+    "cascade": {
+      "accuracy": 0.7166666666666667,
+      "latency_p50_ms": 720.0827225024113,
+      "latency_p95_ms": 1145.228695745027,
+      "total_s": 83.81027518007613,
+      "by_split_accuracy": {
+        "ARC-Challenge": 0.6333333333333333,
+        "ARC-Easy": 0.8
+      },
+      "escalation_rate": 0.7833333333333333,
+      "routes": {
+        "escalated": 94,
+        "cheap": 26
+      }
+    },
+    "chain_pass1": {
+      "accuracy": 0.7083333333333334,
+      "latency_p50_ms": 658.9120214994182,
+      "latency_p95_ms": 1360.4114034496888,
+      "total_s": 85.72964837892505,
+      "by_split_accuracy": {
+        "ARC-Challenge": 0.6166666666666667,
+        "ARC-Easy": 0.8
+      },
+      "escalation_rate": 0.7833333333333333,
+      "routes": {
+        "escalated": 94,
+        "cheap": 26
+      },
+      "cache_status": {
+        "MISS": 114,
+        "BYPASS": 6
+      }
+    },
+    "chain_pass2": {
+      "accuracy": 0.7083333333333334,
+      "latency_p50_ms": 14.490260000457056,
+      "latency_p95_ms": 76.1679196955798,
+      "total_s": 7.0038457050250145,
+      "by_split_accuracy": {
+        "ARC-Challenge": 0.6166666666666667,
+        "ARC-Easy": 0.8
+      },
+      "escalation_rate": 0.7833333333333333,
+      "routes": {
+        "escalated": 94,
+        "cheap": 26
+      },
+      "cache_status": {
+        "HIT_EXACT": 114,
+        "BYPASS": 6
+      }
+    }
+  }
+}

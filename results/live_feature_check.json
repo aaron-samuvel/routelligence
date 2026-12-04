@@ -1,0 +1,303 @@
+{
+  "when": "2026-12-04 11:18:26 -0500",
+  "elapsed_s": 28.3,
+  "passed": 59,
+  "total": 59,
+  "checks": [
+    {
+      "feature": "/health ok: models present, calibrated, policy loaded, VeraCache reachable",
+      "ok": true,
+      "detail": "{'status': 'ok', 'calibrated': True, 'policy_rules': 3, 'veracache': 'ok', 'auth': 'api_keys', 'upstream': 'ok'}"
+    },
+    {
+      "feature": "/live and /ready return 200",
+      "ok": true,
+      "detail": ""
+    },
+    {
+      "feature": "/v1/models lists 'auto' plus upstream models",
+      "ok": true,
+      "detail": "['auto', 'llama3.2:3b', 'llama3.2:1b', 'qwen2.5:0.5b']"
+    },
+    {
+      "feature": "API key required (401 without key)",
+      "ok": true,
+      "detail": "401"
+    },
+    {
+      "feature": "wrong API key -> 401",
+      "ok": true,
+      "detail": "401"
+    },
+    {
+      "feature": "cascade answers 'auto' with routing headers + body info",
+      "ok": true,
+      "detail": "{'route': 'cheap', 'model': 'qwen2.5:0.5b', 'confidence': '0.9905', 'threshold': '0.96', 'tenant': 'alpha', 'policy-rule': 'default'}"
+    },
+    {
+      "feature": "default ERROR_BUDGET=0.02 uses calibrated threshold 0.96",
+      "ok": true,
+      "detail": "0.96"
+    },
+    {
+      "feature": "X-Routelligence-Error-Budget: 0.1 -> threshold 0.64",
+      "ok": true,
+      "detail": "0.64"
+    },
+    {
+      "feature": "X-Routelligence-Threshold: 0 keeps the cheap answer",
+      "ok": true,
+      "detail": "cheap"
+    },
+    {
+      "feature": "X-Routelligence-Force: cheap",
+      "ok": true,
+      "detail": "forced_cheap"
+    },
+    {
+      "feature": "X-Routelligence-Force: strong answered by llama3.2:3b",
+      "ok": true,
+      "detail": "('forced_strong', 'llama3.2:3b')"
+    },
+    {
+      "feature": "strong calls go through VeraCache: MISS then HIT",
+      "ok": true,
+      "detail": "('MISS', 'HIT_EXACT', '533.19', '37.6')"
+    },
+    {
+      "feature": "VeraCache hit is faster than the miss",
+      "ok": true,
+      "detail": "('533.19', '37.6')"
+    },
+    {
+      "feature": "policy rule code-and-math-go-strong -> policy_strong",
+      "ok": true,
+      "detail": "('policy_strong', 'code-and-math-go-strong')"
+    },
+    {
+      "feature": "policy rule tiny-greetings-stay-cheap -> policy_cheap",
+      "ok": true,
+      "detail": "('policy_cheap', 'tiny-greetings-stay-cheap')"
+    },
+    {
+      "feature": "header rule premium-tenant-strict-budget applies error_budget 0.01 (threshold 0.99)",
+      "ok": true,
+      "detail": "('cheap', '0.99', 0.01)"
+    },
+    {
+      "feature": "cost budget caps escalation -> budget_capped",
+      "ok": true,
+      "detail": "('budget_capped', ['escalation would cost ~$0.000029 > budget $0.000000'])"
+    },
+    {
+      "feature": "latency budget caps escalation -> budget_capped",
+      "ok": true,
+      "detail": "('budget_capped', ['escalation would take ~1366 ms > budget 5 ms'])"
+    },
+    {
+      "feature": "threshold 1.0 without budgets escalates",
+      "ok": true,
+      "detail": "('escalated', 'llama3.2:3b')"
+    },
+    {
+      "feature": "non-routed model name is passed through (direct)",
+      "ok": true,
+      "detail": "direct"
+    },
+    {
+      "feature": "stream=true returns SSE with routing info and [DONE]",
+      "ok": true,
+      "detail": "('cheap', 'B) Carbon dioxide')"
+    },
+    {
+      "feature": "invalid X-Routelligence-Error-Budget -> 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "feature": "invalid X-Routelligence-Force -> 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "feature": "body over MAX_BODY_BYTES -> 413",
+      "ok": true,
+      "detail": "413"
+    },
+    {
+      "feature": "malformed JSON -> 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "feature": "admin endpoints need X-Admin-Token (403)",
+      "ok": true,
+      "detail": "403"
+    },
+    {
+      "feature": "/admin/recent lists routed requests",
+      "ok": true,
+      "detail": "14"
+    },
+    {
+      "feature": "/admin/policy describes rules",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "feature": "/admin/policy/test dry-run",
+      "ok": true,
+      "detail": "{'rule': 'code-and-math-go-strong', 'action': 'strong'}"
+    },
+    {
+      "feature": "policy hot reload picks up a new rule",
+      "ok": true,
+      "detail": "({'reloaded': True, 'rules': 4}, 'policy_cheap')"
+    },
+    {
+      "feature": "invalid policy reload rejected, old policy kept",
+      "ok": true,
+      "detail": "(400, \"policy not reloaded: rule 'broken': action must be one of ('cascade', 'cheap', '\")"
+    },
+    {
+      "feature": "/metrics JSON: routes, tenants, VeraCache hits, cost estimate",
+      "ok": true,
+      "detail": "{'requests': 15, 'routes': {'cheap': 5, 'forced_cheap': 1, 'forced_strong': 2, 'policy_strong': 1, 'policy_cheap': 2, 'budget_capped': 2, 'escalated': 1, 'direct': 1}, 'veracache_hits': 1, 'budget_capped': 2, 'streamed': 1, 'auth_failures': 2}"
+    },
+    {
+      "feature": "/metrics/prometheus exposes counters and latency histogram",
+      "ok": true,
+      "detail": "70"
+    },
+    {
+      "feature": "/dashboard serves HTML",
+      "ok": true,
+      "detail": "5956"
+    },
+    {
+      "feature": "CLI health",
+      "ok": true,
+      "detail": "{\n  \"status\": \"ok\",\n  \"version\": \"0.1.0\",\n  \"cheap_model\": \"qwen2.5:0.5b\",\n  \"st"
+    },
+    {
+      "feature": "CLI stats",
+      "ok": true,
+      "detail": "{\n  \"requests\": 15,\n  \"routes\": {\n    \"cheap\": 5,\n    \"forced_cheap\": 1,\n    \"fo"
+    },
+    {
+      "feature": "CLI ask --budget",
+      "ok": true,
+      "detail": "B) Carbon dioxide {\"route\": \"cheap\", \"confidence\": 0.9905, \"threshold\": 0.83, \"threshold_source\": \"calibrated(budget=0.0"
+    },
+    {
+      "feature": "CLI ask --stream",
+      "ok": true,
+      "detail": "Hello! How can I help you today? {\"route\": \"policy_cheap\", \"confidence\": null, \"threshold\": 0.96, \"threshold_source\": \"c"
+    },
+    {
+      "feature": "CLI policy (admin)",
+      "ok": true,
+      "detail": "{\n  \"source\": \"/tmp/rl_live_4ywqoekf/policy.yaml\",\n  \"default\": {\n    \"name\": \"d"
+    },
+    {
+      "feature": "CLI reload-policy",
+      "ok": true,
+      "detail": "{\n  \"reloaded\": true,\n  \"rules\": 3\n}\n"
+    },
+    {
+      "feature": "CLI policy-check shows the matching rule",
+      "ok": true,
+      "detail": "{   \"valid\": true,   \"source\": \"examples/policy.yaml\",   \"default\": {     \"name\": \"default\",     \"action\": \"cascade\"   }"
+    },
+    {
+      "feature": "CLI policy-check fails on a missing/invalid file",
+      "ok": true,
+      "detail": "INVALID: POLICY_FILE /tmp/rl_live_4ywqoekf/missing.yaml does not exist\n"
+    },
+    {
+      "feature": "CLI calibrate reproduces results/calibration.json from the labelled CSV",
+      "ok": true,
+      "detail": "{'0.01': 0.99, '0.02': 0.96, '0.05': 0.83, '0.1': 0.64}"
+    },
+    {
+      "feature": "in-flight request finishes during shutdown (200 after SIGTERM)",
+      "ok": true,
+      "detail": "(200, '4620.15')"
+    },
+    {
+      "feature": "SIGTERM -> graceful shutdown (lifespan completes, 'Routelligence stopped')",
+      "ok": true,
+      "detail": "(-15, 4.4)"
+    },
+    {
+      "feature": "logs are JSON lines",
+      "ok": true,
+      "detail": "31/31"
+    },
+    {
+      "feature": "per-tenant rate limit -> 429 with Retry-After",
+      "ok": true,
+      "detail": "[200, 200, 429]"
+    },
+    {
+      "feature": "rate limit is per tenant (other tenant still 200)",
+      "ok": true,
+      "detail": "200"
+    },
+    {
+      "feature": "invalid X-Routelligence-Tenant -> 400",
+      "ok": true,
+      "detail": "400"
+    },
+    {
+      "feature": "cheap model down -> fallback_strong answers",
+      "ok": true,
+      "detail": "['fallback_strong', 'fallback_strong', 'fallback_strong']"
+    },
+    {
+      "feature": "circuit opens after BREAKER_FAILURES; /health degraded (503) lists the missing model",
+      "ok": true,
+      "detail": "{'llama3.2:3b': {'state': 'closed', 'consecutive_failures': 0, 'retry_in_s': 0.0, 'latency_ewma_ms': 233.7}, 'no-such-model:0.1b': {'state': 'open', 'consecutive_failures': 2, 'retry_in_s': 299.6, 'latency_ewma_ms': None}}"
+    },
+    {
+      "feature": "third request skips the open circuit (no cheap call)",
+      "ok": true,
+      "detail": "['no-such-model:0.1b circuit open']"
+    },
+    {
+      "feature": "strong model down during escalation -> fallback_cheap keeps the cheap answer",
+      "ok": true,
+      "detail": "(200, 'fallback_cheap')"
+    },
+    {
+      "feature": "VeraCache down -> strong call still succeeds directly, veracache_errors counted",
+      "ok": true,
+      "detail": "(200, 1, 'unreachable: ConnectError (strong calls go direct)')"
+    },
+    {
+      "feature": "upstream unreachable -> 502 OpenAI-style error",
+      "ok": true,
+      "detail": "502"
+    },
+    {
+      "feature": "upstream unreachable -> /health 503, /live still 200",
+      "ok": true,
+      "detail": "unreachable: ConnectError"
+    },
+    {
+      "feature": "bad config (ERROR_BUDGET=5) refuses to start (exit 2)",
+      "ok": true,
+      "detail": "(2, '    For further information visit https://errors.pydantic.dev/2.14/v/value_error')"
+    },
+    {
+      "feature": "bad config (SCORER=magic) refuses to start (exit 2)",
+      "ok": true,
+      "detail": "(2, '    For further information visit https://errors.pydantic.dev/2.14/v/value_error')"
+    },
+    {
+      "feature": "bad config (invalid POLICY_FILE) refuses to start (exit 2)",
+      "ok": true,
+      "detail": "(2, \"rule 'x': action must be one of ('cascade', 'cheap', 'strong')\")"
+    }
+  ]
+}
