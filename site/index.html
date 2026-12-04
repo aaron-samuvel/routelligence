@@ -18,12 +18,28 @@
       The escalation threshold is calibrated so that accuracy lost compared with always using the large model stays under an error budget
       you choose, with 95&nbsp;% confidence.</p>
     <p class="cta"><a class="btn" href="https://github.com/aaron-samuvel/routelligence">View code on GitHub</a>
-      <a class="btn ghost" href="#results">Measured results</a> <a class="btn ghost" href="#demo">Interactive demo</a>
+      <a class="btn ghost" href="#results">Measured results</a> <a class="btn ghost" href="#replay">Live replay</a> <a class="btn ghost" href="#demo">What-if demo</a>
       <a class="btn ghost" href="https://aaron-samuvel.github.io/veracache/">Companion: VeraCache</a></p>
     <div id="headline" class="stats"></div>
   </div>
 </header>
 <main class="wrap">
+<section id="features">
+  <h2>Features</h2>
+  <div class="grid3">
+    <div class="card"><h3>Calibrated cascade</h3><p>Cheap model first, escalate when confidence &lt; τ(ε). τ comes from a Clopper-Pearson bound on regret.
+      Pick the budget per request with <code>X-Routelligence-Error-Budget</code>.</p></div>
+    <div class="card"><h3>Routing policy</h3><p>YAML rules match keywords, regex, length, tenant, headers or model, and pick <code>cascade</code>, <code>cheap</code> or <code>strong</code>
+      with their own ε, τ and models. Hot reload and dry-run endpoint included.</p></div>
+    <div class="card"><h3>Cost &amp; latency budgets</h3><p><code>X-Routelligence-Max-Cost-Usd</code> / <code>-Max-Latency-Ms</code>: if escalating would exceed the budget,
+      the cheap answer is kept (<code>budget_capped</code>).</p></div>
+    <div class="card"><h3>Fallbacks</h3><p>Cheap model down → the strong model answers. Strong model down → the cheap answer is kept. A per-model circuit breaker skips failing models.</p></div>
+    <div class="card"><h3>VeraCache inside or in front</h3><p>Strong-model calls can go through <a href="https://aaron-samuvel.github.io/veracache/">VeraCache</a>
+      (with direct fallback if it fails), or VeraCache can sit in front so repeated traffic skips routing entirely.</p></div>
+    <div class="card"><h3>Production basics</h3><p>OpenAI-compatible API with SSE streaming, API keys per tenant, rate limits, body limit, <code>/live</code> <code>/ready</code> <code>/health</code>,
+      Prometheus, dashboard, JSON logs, graceful shutdown, strict config validation, Docker, CI and a CLI.</p></div>
+  </div>
+</section>
 <section>
   <h2>The problem</h2>
   <p>Small local models (0.5B parameters) are fast and cheap but often wrong. Larger ones (3B) are more accurate but several times slower on a
@@ -65,17 +81,36 @@ flowchart LR
   <div id="strategies"></div>
   <h3>Calibrated cascade, 50 random 50/50 calibrate/test splits</h3>
   <div id="cascade"></div>
-  <h3>Live proxy benchmark</h3>
+  <h3>Live proxy benchmark on fresh held-out questions</h3>
   <div id="bench"></div>
+  <h3>Negative result: combining scorers</h3>
+  <div id="combined"></div>
   <div class="charts">
     <figure><img src="assets/cost_vs_accuracy_usd.png" alt="accuracy vs cost"><figcaption>Accuracy vs estimated cost (assumed prices)</figcaption></figure>
     <figure><img src="assets/cost_vs_accuracy_latency.png" alt="accuracy vs latency"><figcaption>Accuracy vs measured latency</figcaption></figure>
     <figure><img src="assets/escalation_vs_budget.png" alt="escalation vs budget"><figcaption>Escalation rate vs error budget</figcaption></figure>
-    <figure><img src="assets/live_latency.png" alt="live latency"><figcaption>Live proxy latency per phase</figcaption></figure>
+    <figure><img src="assets/live_latency_bench_live.png" alt="live latency"><figcaption>Live proxy latency per phase</figcaption></figure>
   </div>
 </section>
+<section id="replay">
+  <h2>Live replay <span class="tag">replay of recorded requests, not a live model</span></h2>
+  <p>These are the <span id="rn"></span> real requests from the held-out live benchmark (questions never used for calibration), replayed in their original order
+    with the measured latency. In the <b>cascade</b> phase, each question went to the running proxy at ε = 2&nbsp;%. In <b>chain pass 2</b>, the same questions
+    were sent again with VeraCache in front.</p>
+  <div class="controls"><select id="rphase"><option value="cascade">cascade (Routelligence)</option><option value="chain_pass2">chain pass 2 (VeraCache → Routelligence)</option></select>
+    <button id="rplay">▶ Replay</button> <select id="rspeed"><option value="1">real time</option><option value="5" selected>5× faster</option><option value="20">20× faster</option></select></div>
+  <div class="counters" id="rcount"></div>
+  <div class="log" id="rlog"></div>
+</section>
+<section id="checks">
+  <h2>Every feature verified live</h2>
+  <p class="note"><code>scripts/live_feature_check.py</code> starts real Routelligence instances and a temporary real VeraCache against real Ollama models,
+    and exercises each documented feature. Result of the latest run:</p>
+  <div id="checksum"></div>
+  <div id="checktable"></div>
+</section>
 <section id="demo">
-  <h2>Interactive demo <span class="tag">computed in your browser from recorded real outputs</span></h2>
+  <h2>What-if demo <span class="tag">computed in your browser from recorded real outputs</span></h2>
   <p>Each of the <span id="nq"></span> ARC questions has a recorded qwen2.5:0.5b answer with its confidence and a recorded llama3.2:3b answer.
     Move the threshold to see what the cascade would have done. No model runs in the page.</p>
   <label>escalate when confidence &lt; τ = <b id="tval"></b> <input id="tslider" type="range" min="0" max="1" step="0.01" value="0.8"></label>
@@ -112,6 +147,8 @@ cd routelligence && bash scripts/setup.sh && bash scripts/run.sh
       logprob scorer falls back to the mean token probability, which was not evaluated here.</li>
     <li>The guarantee assumes live traffic resembles the calibration data, and the sample is 500 questions, so the bounds are wide.</li>
     <li>Latency was measured sequentially on one CPU VM. Laptop numbers will differ. Dollar costs are illustrative assumptions.</li>
+    <li>At ε = 5&nbsp;%, 8&nbsp;% of the 50 calibration splits went over budget on the test half (nominal 5&nbsp;%), because each half has only 250 questions.</li>
+    <li>On the live held-out run at ε = 2&nbsp;%, the cascade kept accuracy but saved little (78&nbsp;% escalated). Larger savings need a looser budget.</li>
     <li>Answers are graded by exact letter match. If the model replied with anything other than a letter, the answer counts as wrong.</li>
   </ul>
 </section>

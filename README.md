@@ -97,16 +97,22 @@ Response headers: `X-Routelligence-Route` (`cheap`, `escalated`, `policy_cheap`,
 
 ```yaml
 version: 1
-default: {action: cascade}
+default:
+  action: cascade            # calibrated cheap -> strong cascade
 rules:
   - name: code-and-math-go-strong
-    match: {any_keywords: ["stack trace", "write a function", "sql query"]}
+    match:
+      any_keywords: ["stack trace", "traceback", "write a function", "sql query", "prove that"]
     action: strong
   - name: tiny-greetings-stay-cheap
-    match: {regex: "^(hi|hello|thanks)\\b", max_chars: 40}
+    match:
+      regex: "^(hi|hello|hey|thanks|thank you)\\b"
+      max_chars: 40
     action: cheap
   - name: premium-tenant-strict-budget
-    match: {headers: {x-tier: premium}}
+    match:
+      headers: {x-tier: premium}
+    action: cascade
     error_budget: 0.01
 ```
 Validate it with `python -m routelligence.cli policy-check examples/policy.yaml --prompt "hello"`. Reload it without a restart with `POST /admin/policy/reload` (an invalid file is rejected and the old policy stays).
@@ -142,7 +148,9 @@ or set `VERACACHE_URL=http://127.0.0.1:8000/v1` here, so only strong-model answe
 Scorer AUROC (predicting when the cheap model is wrong): logprob 0.756, self-consistency 0.711, verifier 0.605. Combining scorers gave **no** gain (negative result, `results/combined_scorer.json`).
 At ε = 1 % no threshold is provably safe, so the cascade always escalates (as it should).
 
-LIVE_SUMMARY
+**Live, on 120 fresh held-out questions** through the running proxy (ε = 2 %): cascade 71.7 % vs strong-only 66.7 % vs cheap-only 47.5 %, with 21.7 % answered by the 0.5b model alone.
+With VeraCache in front, repeated requests took **14 ms p50** instead of 659 ms (total 85.7 s → 7.0 s).
+**Live feature check: 59/59 PASS** (`scripts/live_feature_check.py`; the table is in [RESULTS.md](RESULTS.md#3-live-feature-check-5959-pass)).
 
 ## Reproducing
 
@@ -158,7 +166,7 @@ python scripts/build_site_data.py
 
 ## Tests and CI
 
-`pytest -q` runs the unit tests and proxy integration tests with a fake upstream: routing, scorers, calibration, policy, fallbacks and breaker,
+`pytest -q`: **65 passed, 2 skipped** (the 2 are end-to-end tests that need a live proxy). It runs the unit tests and proxy integration tests with a fake upstream: routing, scorers, calibration, policy, fallbacks and breaker,
 budgets, VeraCache integration, auth, rate limits, streaming, Prometheus, probes, config validation and CLI. End-to-end tests run when a live proxy is up.
 GitHub Actions runs ruff and pytest on Python 3.12 and 3.13, builds the Docker image and smoke-tests it.
 
