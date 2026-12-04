@@ -41,10 +41,10 @@ def test_e2e_route_and_force():
     r = httpx.post(
         f"{URL}/v1/chat/completions",
         timeout=300,
-        headers={"X-Routelligence-Threshold": "1.01"},
+        headers={"X-Routelligence-Threshold": "1.0"},  # valid range is 0..1
         json={"model": "auto", "messages": [{"role": "user", "content": Q}], "max_tokens": 4},
     )
-    assert r.headers["x-routelligence-route"] == "escalated"
+    assert r.status_code == 200 and r.headers["x-routelligence-route"] == "escalated"
     assert httpx.get(f"{URL}/metrics").json()["requests"] >= 2
 
 
