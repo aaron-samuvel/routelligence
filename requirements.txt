@@ -8,4 +8,4 @@ pydantic-settings==2.16.4
 python-dotenv==1.2.4
 numpy==2.5.5
 scipy==1.18.1
-PyYAML==6.0.4
+PyYAML==6.0.5
